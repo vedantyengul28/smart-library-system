@@ -1,0 +1,3191 @@
+{
+  "books":
+[
+{
+  "srNO" : 1,
+  "bookName" : "Data Structres using C and C++",
+  "author" : "Yedidyah Langsam",
+  "publisher" : "PHI"
+},
+{
+  "srNO" : 2,
+  "bookName" : "Probability, Random variables",
+  "author" : "Peyton Z, Peebles, JR",
+  "publisher" : "McGraw Hill"
+},
+{
+  "srNO" : 3,
+  "bookName" : "Principles of Electromagnetics",
+  "author" : "Matthew N.O. Sadika",
+  "publisher" : "Oxford"
+},
+{
+  "srNO" : 4,
+  "bookName" : "Millman’s Integrated Electronics",
+  "author" : "Jacob Millman",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 5,
+  "bookName" : "Networks Line And Fields",
+  "author" : "John D. Ryder",
+  "publisher" : "PHI"
+},
+{
+  "srNO" : 6,
+  "bookName" : "Electronic Communication Systems",
+  "author" : "George Kennedy",
+  "publisher" : "Mc Graw"
+},
+{
+  "srNO" : 7,
+  "bookName" : "Programming Windows",
+  "author" : "Charles Petzold",
+  "publisher" : "Dreamtech"
+},
+{
+  "srNO" : 8,
+  "bookName" : "Date And Computer Communication",
+  "author" : "William Stallings",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 9,
+  "bookName" : "Personnel Management",
+  "author" : "C.B. Mamoria",
+  "publisher" : "HPH"
+},
+{
+  "srNO" : 10,
+  "bookName" : "Digital Signal Processing",
+  "author" : "Jonn G. Proakis",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 11,
+  "bookName" : "Advanced Engineering Mathematics",
+  "author" : "Erwin Kreyszig",
+  "publisher" : "VJV"
+},
+{
+  "srNO" : 12,
+  "bookName" : "Op-Amps & Linear Integrated Circuits",
+  "author" : "Ramakant A. Gayakwad",
+  "publisher" : "PHI"
+},
+{
+  "srNO" : 13,
+  "bookName" : "Foundations of Programming Languages",
+  "author" : "Seyed H. Roosta",
+  "publisher" : "Cengage Learning"
+},
+{
+  "srNO" : 14,
+  "bookName" : "Fundamentals of Digital Circuits",
+  "author" : "A.    Anand Kumar",
+  "publisher" : "PHI"
+},
+{
+  "srNO" : 15,
+  "bookName" : "Applied Mathematics-I",
+  "author" : "P. N. Wartikar",
+  "publisher" : "Pune Vidyarth"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Griha Prakasan"
+},
+{
+  "srNO" : 16,
+  "bookName" : "Theory of Computer Science",
+  "author" : "K. L. P. Mishra",
+  "publisher" : "PHI"
+},
+{
+  "srNO" : 17,
+  "bookName" : "Introduction to Languages & the Theory of Computation",
+  "author" : "John C. Martin",
+  "publisher" : "MC Graw Hill"
+},
+{
+  "srNO" : 18,
+  "bookName" : "HVDC Power Transmission Systems",
+  "author" : "K. R. Padiyar",
+  "publisher" : "A new Age Techno Press"
+},
+{
+  "srNO" : 19,
+  "bookName" : "Power Electronics Circuits; Devices and Applications",
+  "author" : "Muhammad H. Rashid",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 20,
+  "bookName" : "Computer Networks",
+  "author" : "Andrew S. Tanenbaum",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 21,
+  "bookName" : "Applied Mathematics-II",
+  "author" : "P. N. Wartikar",
+  "publisher" : "Pune Vidyarthi Grina Prakason"
+},
+{
+  "srNO" : 22,
+  "bookName" : "Discrete – Time Signal Processing",
+  "author" : "Alan V. Oppenheim",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 23,
+  "bookName" : "Signals and Systems",
+  "author" : "Simon Haykin",
+  "publisher" : "WSE"
+},
+{
+  "srNO" : 24,
+  "bookName" : "The Theory of Computation",
+  "author" : "Bernard M. Moret",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 25,
+  "bookName" : "Communication Systems",
+  "author" : "Simon Haykin",
+  "publisher" : "WSE"
+},
+{
+  "srNO" : 26,
+  "bookName" : "Managing Technology & Innovation for Competitive Advantage",
+  "author" : "V. K. Naroyanan",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 27,
+  "bookName" : "Software Engineering",
+  "author" : "Roger S. Pressman PhD",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 28,
+  "bookName" : "Electronic Circuits Analysis & Design",
+  "author" : "Donald A. Neamen",
+  "publisher" : "Tata Mc Graw Hill"
+},
+{
+  "srNO" : 29,
+  "bookName" : "Electrical and Electronic Technology",
+  "author" : "John Hiley, Keith Brown,",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Lav Mckenzie Smith",
+  "publisher" : null
+},
+{
+  "srNO" : 30,
+  "bookName" : "Computer Organization",
+  "author" : "V. Carl Hamacher",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Zvonko G. Varnesic",
+  "publisher" : null
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Safwat G. Zakey",
+  "publisher" : null
+},
+{
+  "srNO" : 31,
+  "bookName" : "Discrete – Time Control Systems",
+  "author" : "Katsuhiko Ogata",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 32,
+  "bookName" : "Microprocessor Architecture, Programming & Applications with the 8085",
+  "author" : "Ramesh S. Gaonkar",
+  "publisher" : "Penram Internatenal Publishing (INDIA)"
+},
+{
+  "srNO" : 33,
+  "bookName" : "Electromagnetic Waves & Radiating Systems",
+  "author" : "Edward c. Jordan",
+  "publisher" : "Eastern Economy Editiens"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Keith G. Balmain",
+  "publisher" : null
+},
+{
+  "srNO" : 34,
+  "bookName" : "Communication Systems",
+  "author" : "A.    Bruce Carlson",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 35,
+  "bookName" : "Digital and Analog Communication",
+  "author" : "K. Sam Shammugam",
+  "publisher" : "Wiley"
+},
+{
+  "srNO" : null,
+  "bookName" : "System",
+  "author" : null,
+  "publisher" : null
+},
+{
+  "srNO" : 36,
+  "bookName" : "Digital Electronics & Microcomputers",
+  "author" : "R. K. Gaur",
+  "publisher" : "Dhanpat Rai & Sons"
+},
+{
+  "srNO" : 37,
+  "bookName" : "Television Engineering",
+  "author" : "Arvind M. Dhake",
+  "publisher" : "Tata Mc Graw"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Hill"
+},
+{
+  "srNO" : 38,
+  "bookName" : "Electronic Devices & Circuit Theory",
+  "author" : "Robert L. Boylestad Louis Nashelskey",
+  "publisher" : "Eastern Economy Edition"
+},
+{
+  "srNO" : 39,
+  "bookName" : "Circuits and Networks",
+  "author" : "A. Sudhakar",
+  "publisher" : "Tata Mc Graw"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "S. P. Shyammohan",
+  "publisher" : "Hill"
+},
+{
+  "srNO" : 40,
+  "bookName" : "Electronic Circuit Design",
+  "author" : "S. N. Talkar",
+  "publisher" : "Sadhu Sudha"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Dr. T. R. Sontakke",
+  "publisher" : "Prakashan, Nanded"
+},
+{
+  "srNO" : 41,
+  "bookName" : "A Monograph on Electronics Design principles",
+  "author" : "N. C. Goyal",
+  "publisher" : "Khamma Publication"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "A. K. Khetan",
+  "publisher" : "Delhi"
+},
+{
+  "srNO" : 42,
+  "bookName" : "Introduction to Telecommunication",
+  "author" : "Marion Kole",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Education"
+},
+{
+  "srNO" : 43,
+  "bookName" : "Digital Electronics",
+  "author" : "A.    K. Maini",
+  "publisher" : "Khanna publishers"
+},
+{
+  "srNO" : 44,
+  "bookName" : "Tsy GECA-06 National Conference",
+  "author" : "Conference Proceeding",
+  "publisher" : "Dept of E&TC Govt College of Engg Aurangbad"
+},
+{
+  "srNO" : 45,
+  "bookName" : "Computer Vision & Information Technology",
+  "author" : "K. V. Kale",
+  "publisher" : "D. K. International Publication House"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "S. C. Mehrotra",
+  "publisher" : null
+},
+{
+  "srNO" : 46,
+  "bookName" : "ASIAN conference on Intelligent Systems & Networks",
+  "author" : "Conference Proceeding",
+  "publisher" : "Haryana Engg"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "College"
+},
+{
+  "srNO" : 47,
+  "bookName" : "Project Risk Management",
+  "author" : "Savita Pathak",
+  "publisher" : "Write Academic Series"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Sarika Shwna",
+  "publisher" : null
+},
+{
+  "srNO" : 48,
+  "bookName" : "Fundamentals of Signals & Systems Using the Web & MATLAB",
+  "author" : "Echoard W. Kamen",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Bomie S. Heck",
+  "publisher" : null
+},
+{
+  "srNO" : 49,
+  "bookName" : "Electronic System Design",
+  "author" : "V. R. Udupi",
+  "publisher" : "Mahalaxmi"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "S. R. Dhotre",
+  "publisher" : "Publication House"
+},
+{
+  "srNO" : 50,
+  "bookName" : "Microwaves",
+  "author" : "K C Gupta",
+  "publisher" : "Wiley Eastern"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Limited"
+},
+{
+  "srNO" : 51,
+  "bookName" : "Filter Theory",
+  "author" : "M. U. Nemude",
+  "publisher" : "Viral Prakashan"
+},
+{
+  "srNO" : 52,
+  "bookName" : "Operating Systems",
+  "author" : "Milan Milenkou",
+  "publisher" : "Tata McGraw-Hill"
+},
+{
+  "srNO" : 53,
+  "bookName" : "Electrical Circuit Analysis",
+  "author" : "Soni-Gupta",
+  "publisher" : "Dhanpat Rai & Sons"
+},
+{
+  "srNO" : 54,
+  "bookName" : "Signals & Systems",
+  "author" : "D. D. Shah",
+  "publisher" : "Mahalaxmi"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "A. C. Bhagali",
+  "publisher" : "Publication House"
+},
+{
+  "srNO" : 55,
+  "bookName" : "Transducers & Instrumentation",
+  "author" : "S. K. Venkata Ram",
+  "publisher" : "Subhas Stores"
+},
+{
+  "srNO" : 56,
+  "bookName" : "Digital Signal Processing",
+  "author" : "A.    C. Bhagali",
+  "publisher" : "Mahalaxmi"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publication House"
+},
+{
+  "srNO" : 57,
+  "bookName" : "National Conference on Signal Processing, Communication & Control",
+  "author" : "Hemant K. Abhyankar",
+  "publisher" : "Tata McGraw"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Ajay V. Deshmukh",
+  "publisher" : "Hill"
+},
+{
+  "srNO" : 58,
+  "bookName" : "Core Java",
+  "author" : "Horstmann Cornell",
+  "publisher" : "Pearson Education"
+},
+{
+  "srNO" : 59,
+  "bookName" : "Programming in ANSI",
+  "author" : "Balaguruswamy",
+  "publisher" : "Tata McGraw"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Hill"
+},
+{
+  "srNO" : 60,
+  "bookName" : "Operating System Concepts",
+  "author" : "Silberschatz Galvin",
+  "publisher" : "Wiley"
+},
+{
+  "srNO" : 61,
+  "bookName" : "Data Structures Through C",
+  "author" : "Yashwant Kanetkar",
+  "publisher" : "BPB Publication"
+},
+{
+  "srNO" : 62,
+  "bookName" : "Database System Concepts",
+  "author" : "Silberschatz Korth",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 63,
+  "bookName" : "A Modern Approach to Verbal & Non-Verbal Reasoning",
+  "author" : "R. S. Aggrawal",
+  "publisher" : "S. Chand"
+},
+{
+  "srNO" : 64,
+  "bookName" : "Electronic Instrumentation",
+  "author" : "H. S. Kalsi",
+  "publisher" : "Tata McGraw Hill"
+},
+{
+  "srNO" : 65,
+  "bookName" : "Object Oriented Programming with C++",
+  "author" : "Balaguruswamy",
+  "publisher" : "Tata McGraw Hill"
+},
+{
+  "srNO" : 66,
+  "bookName" : "GATE Electronics & Communication Engineering",
+  "author" : "-",
+  "publisher" : "G. K. Publication"
+},
+{
+  "srNO" : 67,
+  "bookName" : "The 8051 Microcontroller & Embedded Systems",
+  "author" : "Muhammad Ali Mazidi",
+  "publisher" : "Pearson Education"
+},
+{
+  "srNO" : 68,
+  "bookName" : "Microprocessor Architecture Programming & Application",
+  "author" : "Ramesh S. Gaonkar",
+  "publisher" : "New Age International publishers"
+},
+{
+  "srNO" : 69,
+  "bookName" : "Digital Principles & Applications",
+  "author" : "Albert Paul Malvino",
+  "publisher" : "Tata McGraw"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Hill"
+},
+{
+  "srNO" : 70,
+  "bookName" : "Digital Principles & Applications",
+  "author" : "Albert Paul Malvino",
+  "publisher" : "Tata McGraw"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Hill"
+},
+{
+  "srNO" : 71,
+  "bookName" : "Principles of Electronics",
+  "author" : "V. K. Mehata",
+  "publisher" : "S. Chand & Company LTD"
+},
+{
+  "srNO" : 72,
+  "bookName" : "Op-Amps & Linear Integrated Circuits",
+  "author" : "Ramakant Gaikwad",
+  "publisher" : "Eastern Economy Edition"
+},
+{
+  "srNO" : 73,
+  "bookName" : "Programming Microsoft ASP. NET 3.5",
+  "author" : "Dino Esposito",
+  "publisher" : "Microsoft"
+},
+{
+  "srNO" : 74,
+  "bookName" : "Electromagnetic Fields",
+  "author" : "Dr. TVS Arun Murthy",
+  "publisher" : "S. Chand"
+},
+{
+  "srNO" : 75,
+  "bookName" : "Electronic Devices & Circuits",
+  "author" : "P. Ramesh Babu",
+  "publisher" : "Scitech"
+},
+{
+  "srNO" : 76,
+  "bookName" : "Linear Integrated Circuits",
+  "author" : "T. R. Ganesh Babu",
+  "publisher" : "Scitech"
+},
+{
+  "srNO" : 77,
+  "bookName" : "Linear Integrated Circuit",
+  "author" : "D. Roy Choudhary",
+  "publisher" : "Scitech"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Shail B. Jain",
+  "publisher" : null
+},
+{
+  "srNO" : 78,
+  "bookName" : "Op-Amps & Linear Integrated Circuit",
+  "author" : "Ramakant A. Gayakwad",
+  "publisher" : "Prentice-Hall"
+},
+{
+  "srNO" : 79,
+  "bookName" : "Design with operational Amplifiers & Analog Integrated Circuit",
+  "author" : "Sergio Franco",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 80,
+  "bookName" : "Operational Amplifiers & Linear IC’s",
+  "author" : "David A. Bell",
+  "publisher" : "Prentice Hall"
+},
+{
+  "srNO" : 81,
+  "bookName" : "Operational Amplifiers & Integrated Circuit",
+  "author" : "K. Lal Kishore",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 82,
+  "bookName" : "Operational Amplifier circuit manual",
+  "author" : "Robert J. Traiser",
+  "publisher" : "Academic Press, INC"
+},
+{
+  "srNO" : 83,
+  "bookName" : "Applications & Design with Analog Integrated Circuit",
+  "author" : "J. Michael Jacob",
+  "publisher" : "Prentice-Hall"
+},
+{
+  "srNO" : 84,
+  "bookName" : "Operational Amplifiers & Linear Integrated Circuit",
+  "author" : "Robert F. Coughlin",
+  "publisher" : "Prentice-Hall"
+},
+{
+  "srNO" : 85,
+  "bookName" : "Operational Amplifiers & Linear Integrated Circuit",
+  "author" : "William D. Stanley",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 86,
+  "bookName" : "Silicon VLSI Technology",
+  "author" : "James D. Plummer",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 87,
+  "bookName" : "Basics of CMOS cell Design",
+  "author" : "Sonia Delmas Bendhia",
+  "publisher" : "Tata Mc-Graw Hill"
+},
+{
+  "srNO" : 88,
+  "bookName" : "Application-Specific Integrated Circuit",
+  "author" : "Michael John Sebastian Smith",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 89,
+  "bookName" : "Semiconductor Devices",
+  "author" : "Nandita Das Gupta",
+  "publisher" : "Prentice-Hall"
+},
+{
+  "srNO" : 90,
+  "bookName" : "Analog Integrated Circuit Design",
+  "author" : "David A. Johns",
+  "publisher" : "Wiley"
+},
+{
+  "srNO" : 91,
+  "bookName" : "Semi Conductor",
+  "author" : "Dr. Werner Kingenstein",
+  "publisher" : "Publicis Corporate"
+},
+{
+  "srNO" : 92,
+  "bookName" : "Semi Conductor Opto-Electronic Devices",
+  "author" : "Pallab Bhattacharya",
+  "publisher" : "Prentice-Hall"
+},
+{
+  "srNO" : 93,
+  "bookName" : "Microprocessor Architecture, Programming & Applications with The 808518080A",
+  "author" : "Gaonkar",
+  "publisher" : "Wiley Eastern"
+},
+{
+  "srNO" : 94,
+  "bookName" : "Design with PIC microcontrollers",
+  "author" : "John B. Peatman",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 95,
+  "bookName" : "Microcontrollers",
+  "author" : "Ajay V. Deshmukh",
+  "publisher" : "Tata Mc Graw Hill"
+},
+{
+  "srNO" : 96,
+  "bookName" : "Advanced Microprocessors & Interfacing Devices",
+  "author" : "Reeba Koral",
+  "publisher" : "Dhanpat rai & co"
+},
+{
+  "srNO" : 97,
+  "bookName" : "Fundamentals of Microprocessors & Microcomputers",
+  "author" : "B.Ram",
+  "publisher" : "Dhanpat Rai Publications"
+},
+{
+  "srNO" : 98,
+  "bookName" : "Digital Design Principles & Practices",
+  "author" : "John F. Wakerly",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 99,
+  "bookName" : "The 8086 Microprocessor",
+  "author" : "Kennesh J. Ayala",
+  "publisher" : "PRI"
+},
+{
+  "srNO" : 100,
+  "bookName" : "Electromagnetic Field Theory & Transmission",
+  "author" : "G.S.N.Raju",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 101,
+  "bookName" : "Networks system",
+  "author" : "D.Roychoudhury",
+  "publisher" : "Wiley Eastern"
+},
+{
+  "srNO" : 102,
+  "bookName" : "Student Reference manual",
+  "author" : "Richard .F.M .Smith",
+  "publisher" : "Prentice –hall"
+},
+{
+  "srNO" : 103,
+  "bookName" : "Basic Electronics",
+  "author" : "B.L.Theraja",
+  "publisher" : "s.chand"
+},
+{
+  "srNO" : 104,
+  "bookName" : "Printed circuit board",
+  "author" : "Waller C.-boss-hart",
+  "publisher" : "Tata Mc Graw hill"
+},
+{
+  "srNO" : 105,
+  "bookName" : "Microprocessor & Microcontroller",
+  "author" : "R. Theagarajan",
+  "publisher" : "Scitech"
+},
+{
+  "srNO" : 106,
+  "bookName" : "Programming customizing the 8051 microcontroller",
+  "author" : "Myke predko",
+  "publisher" : "Tata M C Graw-Hill"
+},
+{
+  "srNO" : 107,
+  "bookName" : "Embedded microcontroller",
+  "author" : "Todd D. morton",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 108,
+  "bookName" : "Digital Design",
+  "author" : "M.morris mono",
+  "publisher" : "Prentice-hall"
+},
+{
+  "srNO" : 109,
+  "bookName" : "Digital Logic & computer Design",
+  "author" : "M.marris mano",
+  "publisher" : "Prentice-hall"
+},
+{
+  "srNO" : 110,
+  "bookName" : "Design & microprocessor Based system",
+  "author" : "V.K.Bansal",
+  "publisher" : "Will Eastren"
+},
+{
+  "srNO" : 111,
+  "bookName" : "Digital signal processing",
+  "author" : "Jonathan cystein",
+  "publisher" : "A wiley"
+},
+{
+  "srNO" : 112,
+  "bookName" : "Satellite communication",
+  "author" : "Robret m.Gagliardi",
+  "publisher" : "C.B.S."
+},
+{
+  "srNO" : 113,
+  "bookName" : "Optical communication components & system",
+  "author" : "J.H.Franz",
+  "publisher" : "Narosa"
+},
+{
+  "srNO" : 114,
+  "bookName" : "Technicians Guide to Fiber optics",
+  "author" : "Sterling",
+  "publisher" : "Vikas"
+},
+{
+  "srNO" : 115,
+  "bookName" : "Satellite communication",
+  "author" : "Dennis Roddy",
+  "publisher" : "m.c.graw hill"
+},
+{
+  "srNO" : 116,
+  "bookName" : "Optical Fiber communication",
+  "author" : "John . M. Senior",
+  "publisher" : "Prentice-hall"
+},
+{
+  "srNO" : 117,
+  "bookName" : "Optical networking & WDM",
+  "author" : "Walter Goralski",
+  "publisher" : "Tata M C Graw-Hill"
+},
+{
+  "srNO" : 118,
+  "bookName" : "Fiber Optic communication",
+  "author" : "Joseph.c.palais",
+  "publisher" : "pearson"
+},
+{
+  "srNO" : 119,
+  "bookName" : "Electrical Engineering materials",
+  "author" : "C.S.Indulkar",
+  "publisher" : "S.Chand"
+},
+{
+  "srNO" : 120,
+  "bookName" : "Understanding fiber optics",
+  "author" : "Jeff hecht",
+  "publisher" : "BPB"
+},
+{
+  "srNO" : 121,
+  "bookName" : "Wireless digital communication",
+  "author" : "Dr. kamilo Feher",
+  "publisher" : "Prentice-hall"
+},
+{
+  "srNO" : 122,
+  "bookName" : "Electrical Engg & Electronics",
+  "author" : "J.B.Gupta",
+  "publisher" : "S.K.Kataria"
+},
+{
+  "srNO" : 123,
+  "bookName" : "Digital communication system",
+  "author" : "Harol d kolimbrins",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 124,
+  "bookName" : "Principles of communication Engineering",
+  "author" : "Anokh singh",
+  "publisher" : "Chand"
+},
+{
+  "srNO" : 125,
+  "bookName" : "Analog & Digital communication system",
+  "author" : "M.Kulkarni",
+  "publisher" : "Umesh"
+},
+{
+  "srNO" : 126,
+  "bookName" : "Microwave Engineering",
+  "author" : "Pater .A.Rizzi",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 127,
+  "bookName" : "Digital satellite communication",
+  "author" : "Tri.T.ha",
+  "publisher" : "M c graw.hill"
+},
+{
+  "srNO" : 128,
+  "bookName" : "Optoelectronics & fiber optic communication",
+  "author" : "C.K.Sarkar",
+  "publisher" : "New Age"
+},
+{
+  "srNO" : 129,
+  "bookName" : "Optical system & processer",
+  "author" : "Joseph shamir",
+  "publisher" : "Prentice-hall"
+},
+{
+  "srNO" : 130,
+  "bookName" : "Optical networks",
+  "author" : "U Y less block",
+  "publisher" : "Pearson Education"
+},
+{
+  "srNO" : 131,
+  "bookName" : "Fundamentals of Optical fiber communication",
+  "author" : "M.sathish kumar",
+  "publisher" : "Prentice-hall of india"
+},
+{
+  "srNO" : 132,
+  "bookName" : "Optical fiber communication",
+  "author" : "John m sentor",
+  "publisher" : "Person Education"
+},
+{
+  "srNO" : 133,
+  "bookName" : "Fiber -Optic communication Tech",
+  "author" : "Djofar kmynbear",
+  "publisher" : "pearson"
+},
+{
+  "srNO" : 134,
+  "bookName" : "Satellite communication",
+  "author" : "Pratt,bostion",
+  "publisher" : "wiley"
+},
+{
+  "srNO" : 135,
+  "bookName" : "Mastering Mastering",
+  "author" : "Craig Bolon",
+  "publisher" : "BPB"
+},
+{
+  "srNO" : 136,
+  "bookName" : "Computer oriented Numerical",
+  "author" : "G.k.Ranganath",
+  "publisher" : null
+},
+{
+  "srNO" : null,
+  "bookName" : "Methods & linear programing",
+  "author" : null,
+  "publisher" : "S.chand"
+},
+{
+  "srNO" : 137,
+  "bookName" : "Data & computer communication",
+  "author" : "williamstallings",
+  "publisher" : "Prentice-hall"
+},
+{
+  "srNO" : 138,
+  "bookName" : "Vector Mechanics for Engineers",
+  "author" : "p-Bear.E.Dussell",
+  "publisher" : "Tata Mc Graw-Hill"
+},
+{
+  "srNO" : 139,
+  "bookName" : "Radio frequency & microwave communication ckt",
+  "author" : "Deventra k Misra",
+  "publisher" : "Weley –John"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "& sons"
+},
+{
+  "srNO" : 140,
+  "bookName" : "Fiber optic communication technology",
+  "author" : "Mynbaev schciner",
+  "publisher" : "pearson"
+},
+{
+  "srNO" : 141,
+  "bookName" : "Optical fiber communication",
+  "author" : "A.Slevrajan, S.kar ,T.Sriniwas",
+  "publisher" : "Tata Mc Graw-Hill"
+},
+{
+  "srNO" : 142,
+  "bookName" : "Fiber optic communication system",
+  "author" : "Govind .P.Agrawal",
+  "publisher" : "A.Jenwelly & son"
+},
+{
+  "srNO" : 143,
+  "bookName" : "Microwave & radar Engineering",
+  "author" : "M.Kulkarni",
+  "publisher" : "Umesh"
+},
+{
+  "srNO" : 144,
+  "bookName" : "Digital signal processor",
+  "author" : "Sen.M.Kuo",
+  "publisher" : "pearson"
+},
+{
+  "srNO" : 145,
+  "bookName" : "Microwave and Radar",
+  "author" : "M. Kulkarni",
+  "publisher" : "Umesh"
+},
+{
+  "srNO" : null,
+  "bookName" : "Engineering Microwave & radar Enginerering",
+  "author" : null,
+  "publisher" : null
+},
+{
+  "srNO" : 146,
+  "bookName" : "Analog signal processing",
+  "author" : "John G Webster",
+  "publisher" : "Weley –John"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "& sons"
+},
+{
+  "srNO" : 147,
+  "bookName" : "Principle of communication simulation",
+  "author" : "Willam H.panter Rappprt",
+  "publisher" : "pearson"
+},
+{
+  "srNO" : 148,
+  "bookName" : "IS-95 CDMA & 2000",
+  "author" : "Garg",
+  "publisher" : "pearson"
+},
+{
+  "srNO" : 149,
+  "bookName" : "Design with PIC Microcontroller",
+  "author" : "John B Peatman",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 150,
+  "bookName" : "Wireless communication tech",
+  "author" : "Blake Blake",
+  "publisher" : "Thomson"
+},
+{
+  "srNO" : 151,
+  "bookName" : "Satellite communication",
+  "author" : "Monojit Mirra",
+  "publisher" : "Prentice Hall"
+},
+{
+  "srNO" : 152,
+  "bookName" : "Satellite communication system engineering",
+  "author" : "Wilbur L.pritehard Nelson",
+  "publisher" : "pearson"
+},
+{
+  "srNO" : 153,
+  "bookName" : "The essential guide to wireless communication",
+  "author" : "Anay Dornan",
+  "publisher" : "pearson"
+},
+{
+  "srNO" : 154,
+  "bookName" : "Satellite communication",
+  "author" : "Pratt,bastion Allnut",
+  "publisher" : "Weley –John"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "& sons"
+},
+{
+  "srNO" : 155,
+  "bookName" : "Communication system engineering",
+  "author" : "John & pork is",
+  "publisher" : "pearson"
+},
+{
+  "srNO" : 156,
+  "bookName" : "Digital signal processing",
+  "author" : "Pork is D Sharma",
+  "publisher" : "pearson"
+},
+{
+  "srNO" : 157,
+  "bookName" : "Digital signal processing Digital signal processing",
+  "author" : "S. Salivahan C. Gnanapriya S.Salivahanan",
+  "publisher" : "Tata MCGraw Hill"
+},
+{
+  "srNO" : 158,
+  "bookName" : "Digital signal processing Digital signal processing",
+  "author" : "Sanjit K. Mitra",
+  "publisher" : "Tata MC Graw Hill"
+},
+{
+  "srNO" : 159,
+  "bookName" : "Fundamental of Digital signal processing",
+  "author" : "Lonnin C. Ludeman",
+  "publisher" : "Weley –John"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "& sons"
+},
+{
+  "srNO" : 160,
+  "bookName" : "Digital signal processing",
+  "author" : "Proake & Manolokis",
+  "publisher" : "Prentice-hall"
+},
+{
+  "srNO" : 161,
+  "bookName" : "Microelectronic ckt",
+  "author" : "Sedra,smith",
+  "publisher" : "Oxford university"
+},
+{
+  "srNO" : 162,
+  "bookName" : "Engineering Electromagnetic",
+  "author" : "Nathan Ida",
+  "publisher" : "Springer International"
+},
+{
+  "srNO" : 163,
+  "bookName" : "Electronic principle & Application",
+  "author" : "A.B.Bhattachary",
+  "publisher" : "Central"
+},
+{
+  "srNO" : 164,
+  "bookName" : "Basic Engineering ckt Analysis",
+  "author" : "J Darid Irwin Neims",
+  "publisher" : "Wiley –John"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "& sons Weley –John & sons"
+},
+{
+  "srNO" : 165,
+  "bookName" : "Fundamentals of Electronics",
+  "author" : "E. Narman Lurch",
+  "publisher" : "Wiley –John"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "& sons"
+},
+{
+  "srNO" : 166,
+  "bookName" : "Electronic Drafting & printed circuit Board Design",
+  "author" : "James. M .Klrkpatrick",
+  "publisher" : "Thomson"
+},
+{
+  "srNO" : 167,
+  "bookName" : "Introduction to Electronics",
+  "author" : "Gates",
+  "publisher" : "Thomson"
+},
+{
+  "srNO" : 168,
+  "bookName" : "Pulse Digital ckt & Computer fundamental",
+  "author" : "R.venkatraman",
+  "publisher" : "Dhanpat Rai"
+},
+{
+  "srNO" : 169,
+  "bookName" : "Digital & Analog communication system",
+  "author" : "K.Sam Shannugam",
+  "publisher" : "Wiley –John"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "& sons"
+},
+{
+  "srNO" : 170,
+  "bookName" : "Light wave communication system A Practical perspective",
+  "author" : "Rajapaa Papama Reddy",
+  "publisher" : "Penram"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Internationl"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "publisher"
+},
+{
+  "srNO" : 171,
+  "bookName" : "Modern Digital & Analog Communication system",
+  "author" : "B.P.Latti",
+  "publisher" : "Oxford"
+},
+{
+  "srNO" : 172,
+  "bookName" : "Principle of Electronic Communication system",
+  "author" : "Frenzal",
+  "publisher" : "MC-Graw Hill"
+},
+{
+  "srNO" : 173,
+  "bookName" : "Electronics Devices",
+  "author" : "Floyd",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 174,
+  "bookName" : "Electronics laboratory primer",
+  "author" : "B.Sabikala",
+  "publisher" : "S.Chand"
+},
+{
+  "srNO" : 175,
+  "bookName" : "Electronics devices & circuit Theory",
+  "author" : "Boylsted Nashebky",
+  "publisher" : "Prentice-hall"
+},
+{
+  "srNO" : 176,
+  "bookName" : "Electronics ckt Analysis & Design",
+  "author" : "Neaman",
+  "publisher" : "Tata MC Graw Hill"
+},
+{
+  "srNO" : 177,
+  "bookName" : "Electronic ckt & system",
+  "author" : "Y.N.Bapat",
+  "publisher" : "Tata MC Graw Hill"
+},
+{
+  "srNO" : 178,
+  "bookName" : "Electronics ckt Analysis",
+  "author" : "Hayt/kemerly/Durbin",
+  "publisher" : "Tata MC Graw Hill"
+},
+{
+  "srNO" : 179,
+  "bookName" : "Electronics product design",
+  "author" : "Kadvskar. V.B. Baru",
+  "publisher" : "Chintan"
+},
+{
+  "srNO" : 180,
+  "bookName" : "Power Electronics",
+  "author" : "Rashind",
+  "publisher" : "pearson"
+},
+{
+  "srNO" : 181,
+  "bookName" : "Optical Fiber communication",
+  "author" : "John M.senior",
+  "publisher" : "pearson"
+},
+{
+  "srNO" : 182,
+  "bookName" : "The Internet starter kit",
+  "author" : "Ned shell",
+  "publisher" : "Techmedia"
+},
+{
+  "srNO" : 183,
+  "bookName" : "Electronic circuit Analysis",
+  "author" : "Paranjonthi",
+  "publisher" : "New Age"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Intertionl"
+},
+{
+  "srNO" : 184,
+  "bookName" : "Network & lines",
+  "author" : "P.C.Raowani",
+  "publisher" : "Nirali"
+},
+{
+  "srNO" : 185,
+  "bookName" : "The Complete Idiot’s",
+  "author" : "Sherry Kinkoph",
+  "publisher" : "Prentice-hall"
+},
+{
+  "srNO" : 186,
+  "bookName" : "Network theory",
+  "author" : "R.G.kudustar",
+  "publisher" : "Pune vidyarthi Granha"
+},
+{
+  "srNO" : 187,
+  "bookName" : "Optoelectronic Engineering",
+  "author" : "Shmbhunath Biwas",
+  "publisher" : "Dhanpatray"
+},
+{
+  "srNO" : 188,
+  "bookName" : "Practical Interfacing Technique for Microprocessor system",
+  "author" : "James w.offrom",
+  "publisher" : "Prentice-hall"
+},
+{
+  "srNO" : 189,
+  "bookName" : "Optical communication",
+  "author" : "Navneet Gupta",
+  "publisher" : "Dhanpatrai"
+},
+{
+  "srNO" : 190,
+  "bookName" : "Optoelectronics",
+  "author" : "Wilson Hawkes",
+  "publisher" : "Prentice-hall of India"
+},
+{
+  "srNO" : 191,
+  "bookName" : "Satellite communication system Engineering",
+  "author" : "Rabern Nelson",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 192,
+  "bookName" : "VLSI Design",
+  "author" : "Sujata Pande",
+  "publisher" : "Dhanpatrai"
+},
+{
+  "srNO" : 193,
+  "bookName" : "Digital Electronics & Microprocessor",
+  "author" : "Anokh singh",
+  "publisher" : "S.chand"
+},
+{
+  "srNO" : 194,
+  "bookName" : "Introduction to Microcomputer",
+  "author" : "Adam Asbome",
+  "publisher" : "Golgotia"
+},
+{
+  "srNO" : 195,
+  "bookName" : "Digital Electronics & Logic Design",
+  "author" : "Somnthan Nayar",
+  "publisher" : "Prentice-hall"
+},
+{
+  "srNO" : 196,
+  "bookName" : "Optical fiber communication",
+  "author" : "Gerd keiser",
+  "publisher" : "MC Graw hill"
+},
+{
+  "srNO" : 197,
+  "bookName" : "Network Analysis",
+  "author" : "Van",
+  "publisher" : "MC Graw hill"
+},
+{
+  "srNO" : 198,
+  "bookName" : "Electrical & Radio Engineering material",
+  "author" : "Tareev",
+  "publisher" : "Mir"
+},
+{
+  "srNO" : 199,
+  "bookName" : "Optical fiber & fiber Optic communication",
+  "author" : "Subirkumar Sarkard",
+  "publisher" : "S.Chand"
+},
+{
+  "srNO" : 200,
+  "bookName" : "Principle of Electronics",
+  "author" : "P.k. Mehata",
+  "publisher" : "S.Chand"
+},
+{
+  "srNO" : 201,
+  "bookName" : "Fiber Optics & Optoelectronics",
+  "author" : "R.P.Khare",
+  "publisher" : "Oxford"
+},
+{
+  "srNO" : 202,
+  "bookName" : "Fiber Optic communication",
+  "author" : "B.C.Agrwal",
+  "publisher" : "Willar"
+},
+{
+  "srNO" : 203,
+  "bookName" : "Technical Writing process & Product",
+  "author" : "Steaven",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 204,
+  "bookName" : "Intel 8085/ Data Manual",
+  "author" : "Steaven",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 205,
+  "bookName" : "Components and Devices",
+  "author" : "Rao",
+  "publisher" : "Nirali"
+},
+{
+  "srNO" : 206,
+  "bookName" : "Satellite Television handbook",
+  "author" : "fppakutty",
+  "publisher" : "B.P.B"
+},
+{
+  "srNO" : 207,
+  "bookName" : "Book of video",
+  "author" : "K.J.Jakson",
+  "publisher" : "Newness Technical book"
+},
+{
+  "srNO" : 208,
+  "bookName" : "Television & Video Engineering",
+  "author" : "Inglis",
+  "publisher" : "MC Graw hill"
+},
+{
+  "srNO" : 209,
+  "bookName" : "Elements of Electronics Engineering",
+  "author" : "R.K. kelkar",
+  "publisher" : "Association of technical authors"
+},
+{
+  "srNO" : 210,
+  "bookName" : "Elements of Electronics Engineering",
+  "author" : "Mahajan kurjekar",
+  "publisher" : "Associated Of Technical"
+},
+{
+  "srNO" : 211,
+  "bookName" : "Mechatronics",
+  "author" : "S.G.mahajan",
+  "publisher" : "Associated Of Technical"
+},
+{
+  "srNO" : 212,
+  "bookName" : "Video Engineering",
+  "author" : "Inglis",
+  "publisher" : "MC Graw hill"
+},
+{
+  "srNO" : 213,
+  "bookName" : "Pulse & Digital circuit",
+  "author" : "P.C.Rao",
+  "publisher" : "Nirali"
+},
+{
+  "srNO" : 214,
+  "bookName" : "Elements of Electronics Engineering",
+  "author" : "S.G.mahajan",
+  "publisher" : "Association of technical authors"
+},
+{
+  "srNO" : 215,
+  "bookName" : "Television Engineering",
+  "author" : "Arvind M Dhake",
+  "publisher" : "Tata MC Graw Hill"
+},
+{
+  "srNO" : 216,
+  "bookName" : "Discrete Structures & Graph theory",
+  "author" : "Bhishma Rao",
+  "publisher" : "Scitech"
+},
+{
+  "srNO" : 217,
+  "bookName" : "National Semiconductor",
+  "author" : "Bhishma Rao",
+  "publisher" : "Scitech"
+},
+{
+  "srNO" : 218,
+  "bookName" : "Electromagnetics",
+  "author" : "B.B.laud",
+  "publisher" : "New Age"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "International publisher"
+},
+{
+  "srNO" : 219,
+  "bookName" : "Network Analysis & synthesis",
+  "author" : "D.H.Barney",
+  "publisher" : "S.Babiarz"
+},
+{
+  "srNO" : 220,
+  "bookName" : "Electronics & communication Engineering Gate",
+  "author" : "D.H.Barney",
+  "publisher" : "G.k.Publister"
+},
+{
+  "srNO" : 221,
+  "bookName" : "Oxford English Minidictionary",
+  "author" : "-",
+  "publisher" : "Oxford"
+},
+{
+  "srNO" : 222,
+  "bookName" : "SCR Manual",
+  "author" : "D. H. Barney",
+  "publisher" : "S. Babiraz"
+},
+{
+  "srNO" : 223,
+  "bookName" : "Biomedical Digital signal Processing",
+  "author" : "Willi’s j. Tompkins Editor",
+  "publisher" : "PHI"
+},
+{
+  "srNO" : 224,
+  "bookName" : "Embedded System",
+  "author" : "Rajkamal",
+  "publisher" : "Tata Mc Graw Hill"
+},
+{
+  "srNO" : 225,
+  "bookName" : "Digital Logic Design",
+  "author" : "P. D. Khandekar",
+  "publisher" : "Nirali"
+},
+{
+  "srNO" : 226,
+  "bookName" : "Data Structures",
+  "author" : "Dilip Kumar Sultania",
+  "publisher" : "Techmax"
+},
+{
+  "srNO" : 227,
+  "bookName" : "The 8051 Microcontroller Embedded Systems",
+  "author" : "Mazidi",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Mckinlay",
+  "publisher" : null
+},
+{
+  "srNO" : 228,
+  "bookName" : "Digital signal processing",
+  "author" : "JohnG .Proakij",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 229,
+  "bookName" : "Modern Electronic Instrumentation&",
+  "author" : "Albert D Helfrick",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : null,
+  "bookName" : "Measurment Tec.",
+  "author" : "Cooper",
+  "publisher" : null
+},
+{
+  "srNO" : 230,
+  "bookName" : "Principles of Power Electronics",
+  "author" : "John.kassakian Marthin F.Schlech Georege c. verghe",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 231,
+  "bookName" : "Electromagnetic Field Theory",
+  "author" : "Dr .S.L.Gupta",
+  "publisher" : "Dhanpat Rai"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Sanjeev Gupta",
+  "publisher" : "Publication"
+},
+{
+  "srNO" : 232,
+  "bookName" : "Programmng in C",
+  "author" : "Ameya kumar path",
+  "publisher" : "Scitech"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Alok kumar Jaghdev",
+  "publisher" : null
+},
+{
+  "srNO" : 233,
+  "bookName" : "Signals and system",
+  "author" : "Nagoor koni",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Edcucation"
+},
+{
+  "srNO" : 234,
+  "bookName" : "Signals & system",
+  "author" : "Nagoor koni",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Edcucation"
+},
+{
+  "srNO" : 235,
+  "bookName" : "Information Theory",
+  "author" : "Ranjan base",
+  "publisher" : "Tata Mc Graw Hill"
+},
+{
+  "srNO" : null,
+  "bookName" : "Coding & Cryptography",
+  "author" : null,
+  "publisher" : null
+},
+{
+  "srNO" : 236,
+  "bookName" : "Digital system principles",
+  "author" : "Ronald.J.Tocci",
+  "publisher" : "PHI"
+},
+{
+  "srNO" : null,
+  "bookName" : "& Applicationans",
+  "author" : null,
+  "publisher" : null
+},
+{
+  "srNO" : 237,
+  "bookName" : "Signals & system",
+  "author" : "Tarun Kumar",
+  "publisher" : "Oxford"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Rawat",
+  "publisher" : null
+},
+{
+  "srNO" : 238,
+  "bookName" : "Signals & system",
+  "author" : "Samarjit Ghosh",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 239,
+  "bookName" : "Digital design",
+  "author" : "M .Morris Mono",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 240,
+  "bookName" : "Electronic Principie",
+  "author" : "Dr. Sanjay Sharma",
+  "publisher" : "Katson"
+},
+{
+  "srNO" : 241,
+  "bookName" : "Electrical Electronics & communication Engg.",
+  "author" : "C.Suresh",
+  "publisher" : "Yesdee"
+},
+{
+  "srNO" : 242,
+  "bookName" : "E-PG Project Exhibition 2015",
+  "author" : "BOS Electronics SPPU",
+  "publisher" : "-"
+},
+{
+  "srNO" : 243,
+  "bookName" : "Fiber Optics & Optoelectronics",
+  "author" : "R. P. Khare",
+  "publisher" : "Oxford"
+},
+{
+  "srNO" : 244,
+  "bookName" : "R F Circuit Design Theory & Application",
+  "author" : "Reinhold Ludwigene Bogdanov",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 245,
+  "bookName" : "R F Microelectronics",
+  "author" : "Behzad Razavi",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 246,
+  "bookName" : "Electronics Product Design",
+  "author" : "R. G. Kadaskar",
+  "publisher" : "Wiley India"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "V. B. Bara",
+  "publisher" : null
+},
+{
+  "srNO" : 247,
+  "bookName" : "Digital Signal Processing",
+  "author" : "P. Ramesh Babu",
+  "publisher" : "Scitech"
+},
+{
+  "srNO" : 248,
+  "bookName" : "Signal & System",
+  "author" : "A.Nagoor Kani",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 249,
+  "bookName" : "Probability, Random Variables & stochastic Methods",
+  "author" : "Himanshu Chaurasiya",
+  "publisher" : "Kataria"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Dr. K. M. Soni",
+  "publisher" : null
+},
+{
+  "srNO" : 250,
+  "bookName" : "Digital Signal Processing",
+  "author" : "Dr. Sanjay Sharma",
+  "publisher" : "Kataria"
+},
+{
+  "srNO" : 251,
+  "bookName" : "Digital signal Processing",
+  "author" : "Nagoor Kani",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 252,
+  "bookName" : "Data Structures using C",
+  "author" : "Udit Aggrawal",
+  "publisher" : "Kataria"
+},
+{
+  "srNO" : 253,
+  "bookName" : "Modern Television Practice",
+  "author" : "R. R. Gulali",
+  "publisher" : "New age International"
+},
+{
+  "srNO" : 254,
+  "bookName" : "IETE Technical Review",
+  "author" : "S. Pal",
+  "publisher" : "Taylor & Francis"
+},
+{
+  "srNO" : 255,
+  "bookName" : "Millman’s Electronics Devices & circuits",
+  "author" : "Jacob Milliman Christos C Hallias, Satyabrata Jit",
+  "publisher" : "Tata Mc Graw Hill"
+},
+{
+  "srNO" : 256,
+  "bookName" : "Data Structures using C",
+  "author" : "Udit Aggrawal",
+  "publisher" : "Kataria"
+},
+{
+  "srNO" : 257,
+  "bookName" : "The AVR Microcontroller & Embedded System using Assembly & C",
+  "author" : "Muhammad Ali Mazidi",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Sarmad Naimi",
+  "publisher" : null
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Sepehr Naimi",
+  "publisher" : null
+},
+{
+  "srNO" : 258,
+  "bookName" : "Data Structures using C",
+  "author" : "E- Balaguruswamy",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 259,
+  "bookName" : "Data Structures using C",
+  "author" : "Udit Aggrawal",
+  "publisher" : "Kataria"
+},
+{
+  "srNO" : 260,
+  "bookName" : "Digital Computer Electronics",
+  "author" : "Malvino Brown",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 261,
+  "bookName" : "Question Bank in Electronics & Communication Engineering",
+  "author" : "J. B. Gupta",
+  "publisher" : "Kataria"
+},
+{
+  "srNO" : 262,
+  "bookName" : "Digital Image Processing using Matlab",
+  "author" : "Rafael C. Gohzokz",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Richard E. Woods",
+  "publisher" : null
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Steven L. Eddis",
+  "publisher" : null
+},
+{
+  "srNO" : 263,
+  "bookName" : "Digital Control & State Variable Methods",
+  "author" : "M Gopal",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 264,
+  "bookName" : "Op-Amp & Linear Integrated Circuits",
+  "author" : "Ramakant A. Gayakwad",
+  "publisher" : "PHI"
+},
+{
+  "srNO" : 265,
+  "bookName" : "Analog Communication Systems",
+  "author" : "Sanjay Sharma",
+  "publisher" : "Kataria"
+},
+{
+  "srNO" : 266,
+  "bookName" : "Integrated Circuits",
+  "author" : "B.Somnathan N,S. R. Deepa",
+  "publisher" : "Vishkarma Publications"
+},
+{
+  "srNO" : 267,
+  "bookName" : "Modern Digital Electronics",
+  "author" : "R.P. Jain",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 268,
+  "bookName" : "Six Sigma Project Management",
+  "author" : "Jeffrey N Louenthal",
+  "publisher" : "New age International"
+},
+{
+  "srNO" : 269,
+  "bookName" : "Gate Instrumentation Engineering Module 4- Analog Integrated Circuits",
+  "author" : "-",
+  "publisher" : "Vidyalankar"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 270,
+  "bookName" : "Gate Instrumentation Engg Module 6-control system",
+  "author" : "-",
+  "publisher" : "Vidyalankar"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 271,
+  "bookName" : "Gate Instrumentation Engg Module 7-control system",
+  "author" : "-",
+  "publisher" : "Vidyalankar"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 272,
+  "bookName" : "Gate Instrumentation Engg Module 5-control system",
+  "author" : "-",
+  "publisher" : "Vidyalankar"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 273,
+  "bookName" : "Gate module1 - Networks",
+  "author" : "-",
+  "publisher" : "Vidyalankar"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 274,
+  "bookName" : "Gate Module 2- electronic Devices",
+  "author" : "-",
+  "publisher" : "Vidyalankar"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 275,
+  "bookName" : "Gate GQ",
+  "author" : "-",
+  "publisher" : "Vidyalankar"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 276,
+  "bookName" : "Gate - EC",
+  "author" : "-",
+  "publisher" : "Vidyalankar"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 277,
+  "bookName" : "Gate Home Assignment",
+  "author" : "-",
+  "publisher" : "Vidyalankar"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 278,
+  "bookName" : "Gate Module 3 – Digital Circuits",
+  "author" : "-",
+  "publisher" : "Vidyalankar"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 279,
+  "bookName" : "Gate Module 8 – Electromagnetics",
+  "author" : "-",
+  "publisher" : "Vidyalankar"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 280,
+  "bookName" : "Electronic Devices & Circuits",
+  "author" : "J. B. Gupta",
+  "publisher" : "Katson"
+},
+{
+  "srNO" : 281,
+  "bookName" : "Digital Signal Processing",
+  "author" : "R. A. Barapate",
+  "publisher" : "Techmax"
+},
+{
+  "srNO" : 282,
+  "bookName" : "Information theory and coding techniques",
+  "author" : "G. R. Patil",
+  "publisher" : "Nirali"
+},
+{
+  "srNO" : 283,
+  "bookName" : "Computer Networks",
+  "author" : "G. R. Patil",
+  "publisher" : "Nirali"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "R. C. Jaiswal",
+  "publisher" : null
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "N. N. Skhare",
+  "publisher" : null
+},
+{
+  "srNO" : 284,
+  "bookName" : "Digital Logic Design",
+  "author" : "J. S. Katre",
+  "publisher" : "Techmax"
+},
+{
+  "srNO" : 285,
+  "bookName" : "Basic Mathematics",
+  "author" : "B.M. Patel",
+  "publisher" : "Nirali"
+},
+{
+  "srNO" : 286,
+  "bookName" : "Broadband Communication System",
+  "author" : "V. S. Bagad",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : 287,
+  "bookName" : "Signal Coding and Estimation Theory",
+  "author" : "G. R. Patil",
+  "publisher" : "Nirali"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "R. C. Jaiswal",
+  "publisher" : null
+},
+{
+  "srNO" : 288,
+  "bookName" : "Computer Networks",
+  "author" : "Prof. Dr. Siddalingesh Gudukeri, Prof. Vitthal B. Jagtap",
+  "publisher" : "Success"
+},
+{
+  "srNO" : 289,
+  "bookName" : "Power Electronics",
+  "author" : "S. D. Sawant",
+  "publisher" : "Nirali"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "A. K. Jadhav",
+  "publisher" : null
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "S. M. Sharma",
+  "publisher" : null
+},
+{
+  "srNO" : 290,
+  "bookName" : "Power Electronics",
+  "author" : "Dr. J. S. Chitode",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : 291,
+  "bookName" : "Microcontroller & Applications",
+  "author" : "Ms. A. P. Sakhare",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Mrs. R. V. Bhagawat",
+  "publisher" : null
+},
+{
+  "srNO" : 292,
+  "bookName" : "Mobile Communication",
+  "author" : "V. S. Bagad",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : 293,
+  "bookName" : "Mobile Communication",
+  "author" : "Prof. J. Joshi",
+  "publisher" : "Techmax"
+},
+{
+  "srNO" : 294,
+  "bookName" : "Digital Signal Processing",
+  "author" : "Dr. J. S. Chitode",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Dr. V. K. Bairagi",
+  "publisher" : null
+},
+{
+  "srNO" : 295,
+  "bookName" : "Control System",
+  "author" : "R. A. Barapate",
+  "publisher" : "Techmax"
+},
+{
+  "srNO" : 296,
+  "bookName" : "Digital Signal Processing",
+  "author" : "R. A. Barapate",
+  "publisher" : "Tech-Max"
+},
+{
+  "srNO" : 297,
+  "bookName" : "Integrated Circuits & Application",
+  "author" : "J. S. Katre",
+  "publisher" : "Tech-Max"
+},
+{
+  "srNO" : 298,
+  "bookName" : "Integrated Circuits",
+  "author" : "V. A. Bakshi",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "A. P. Godse",
+  "publisher" : null
+},
+{
+  "srNO" : 299,
+  "bookName" : "Integrated Circuits",
+  "author" : "M. Navale",
+  "publisher" : "Tech Easy"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "V. Giri",
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 300,
+  "bookName" : "Wave Theory & Antenna",
+  "author" : "U. A. Bakshi",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "A. V. Bakshi",
+  "publisher" : null
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "K. A. Bakshi",
+  "publisher" : null
+},
+{
+  "srNO" : 301,
+  "bookName" : "Integrated Circuits",
+  "author" : "V. A. Bakshi",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "A. P. Godse",
+  "publisher" : null
+},
+{
+  "srNO" : 302,
+  "bookName" : "Electromagnetics & Transmission Lines",
+  "author" : "V. A. Bakshi",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "A. P. Godse",
+  "publisher" : null
+},
+{
+  "srNO" : 303,
+  "bookName" : "Process Control",
+  "author" : "Bela G Liptak",
+  "publisher" : "Butterworth Helenemann"
+},
+{
+  "srNO" : 304,
+  "bookName" : "Digital Design",
+  "author" : "M. Morris Mano",
+  "publisher" : "PHI"
+},
+{
+  "srNO" : 305,
+  "bookName" : "Basic Electronics & Linear Circuits",
+  "author" : "N. N. Bhargava",
+  "publisher" : "Tata Mc Graw Hill"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "D. C. Kulshreshtha",
+  "publisher" : null
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "S. C. Gupta",
+  "publisher" : null
+},
+{
+  "srNO" : 306,
+  "bookName" : "Projects 24",
+  "author" : "-",
+  "publisher" : "E N Enterprises"
+},
+{
+  "srNO" : 307,
+  "bookName" : "8 bit Microprocessor",
+  "author" : "V. J. Vibhute",
+  "publisher" : "Tech-Max"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "P. B. Borole",
+  "publisher" : null
+},
+{
+  "srNO" : 308,
+  "bookName" : "Electronic Principles",
+  "author" : "David Bates",
+  "publisher" : "Tata Mc Graw Hill"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Albert Malvino",
+  "publisher" : null
+},
+{
+  "srNO" : 309,
+  "bookName" : "Real Time Systems",
+  "author" : "C.M. Krishna",
+  "publisher" : "Tata Mc Graw Hill"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Kang G Shin",
+  "publisher" : null
+},
+{
+  "srNO" : 310,
+  "bookName" : "Operating System Concepts",
+  "author" : "Abrahm Silberschatz",
+  "publisher" : "Wiley"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Peter B. Galvin",
+  "publisher" : "India"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Garg Gange",
+  "publisher" : null
+},
+{
+  "srNO" : 311,
+  "bookName" : "G. R. E.",
+  "author" : "Sharon Weiner",
+  "publisher" : "Galgotia"
+},
+{
+  "srNO" : 312,
+  "bookName" : "Xilinx",
+  "author" : "-",
+  "publisher" : "EXilinx"
+},
+{
+  "srNO" : 313,
+  "bookName" : "Data Structures using C & C++",
+  "author" : "Yedidyah Language Moshe J. Augenstein Aaronm Tehebum",
+  "publisher" : "PHI"
+},
+{
+  "srNO" : 314,
+  "bookName" : "Electronics Device & Circuts",
+  "author" : "S. SaliVhaman N Sureshkumar",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 315,
+  "bookName" : "P. C. Upgrade &Maintenance Guide",
+  "author" : "Mark Minasi",
+  "publisher" : "Sybex"
+},
+{
+  "srNO" : 316,
+  "bookName" : "Starting and Growing your business",
+  "author" : "Sanjyot P. Dunung",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 317,
+  "bookName" : "MSP 430 microcontroller in embedded system projects",
+  "author" : "C.P. Ravikumar",
+  "publisher" : "Elite Publishing"
+},
+{
+  "srNO" : 318,
+  "bookName" : "Circuits & Systems",
+  "author" : "Dr. K. M. Soni",
+  "publisher" : "Katson"
+},
+{
+  "srNO" : 319,
+  "bookName" : "Digital Signal Processing",
+  "author" : "P. Ramesh Babu",
+  "publisher" : "S. T. P."
+},
+{
+  "srNO" : 320,
+  "bookName" : "Basic Electronics",
+  "author" : "Debashiv De",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 321,
+  "bookName" : "Ciruits & Network",
+  "author" : "Asudhakar Shyam mohan S Palli",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 322,
+  "bookName" : "Digital Communication",
+  "author" : "Dr. Sanjay Sharma",
+  "publisher" : "Kaston"
+},
+{
+  "srNO" : 323,
+  "bookName" : "Computer Network",
+  "author" : "A Kash Karan",
+  "publisher" : "Mahalaxmi"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publishing"
+},
+{
+  "srNO" : 324,
+  "bookName" : "Communication System",
+  "author" : "Sanjay Sharma",
+  "publisher" : "Kaston"
+},
+{
+  "srNO" : 325,
+  "bookName" : "Question Bank in Electrical & Electronics Engineering",
+  "author" : "Harsh Rai",
+  "publisher" : "Galgotia"
+},
+{
+  "srNO" : 326,
+  "bookName" : "Data Structures in ‘C’",
+  "author" : "Ellis Horowitz",
+  "publisher" : "Universities Press pvt. Ltd. 3-6-747A"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Sartaj Sahni",
+  "publisher" : "Hydrabad 50002g"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Susan Anderson Freed",
+  "publisher" : null
+},
+{
+  "srNO" : 327,
+  "bookName" : "Object Oriented Programming with C++",
+  "author" : "E-Balaguruswamy",
+  "publisher" : "Mc Graw Hill Eduction India pvt. Ltd."
+},
+{
+  "srNO" : 328,
+  "bookName" : "Object Oriented Programming with C++",
+  "author" : "E-Balaguruswamy",
+  "publisher" : "Mc Graw Hill Eduction India pvt. Ltd."
+},
+{
+  "srNO" : 329,
+  "bookName" : "Modern Digital Electronics",
+  "author" : "Herbert Taub",
+  "publisher" : "Mc Graw Hill Eduction India pvt. Ltd"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Donald L Schilling",
+  "publisher" : null
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Goutam Saha",
+  "publisher" : null
+},
+{
+  "srNO" : 330,
+  "bookName" : "Modern Digital Electronics",
+  "author" : "R. P. Jain",
+  "publisher" : "Mc Graw Hill Eduction India pvt. Ltd"
+},
+{
+  "srNO" : 331,
+  "bookName" : "Communication System",
+  "author" : "Herbert Taub",
+  "publisher" : "Mc Graw Hill Eduction India pvt. Ltd"
+},
+{
+  "srNO" : 332,
+  "bookName" : "Network Analysis & Synthesis",
+  "author" : "Ravish R. Sigh",
+  "publisher" : "Mc Graw Hill Eduction India pvt. Ltd"
+},
+{
+  "srNO" : 333,
+  "bookName" : "Signal & System",
+  "author" : "Simon Haykin",
+  "publisher" : "Willey Student Edition"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Barry Vanveen",
+  "publisher" : null
+},
+{
+  "srNO" : 334,
+  "bookName" : "Communication System",
+  "author" : "A.Bruce Corlson",
+  "publisher" : "Mc Graw Hill Eduction India pvt. Ltd"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Paul B. Crilly",
+  "publisher" : null
+},
+{
+  "srNO" : 335,
+  "bookName" : "Ansi C in Programming",
+  "author" : "E-Balaguruswamy",
+  "publisher" : "Mc Graw Hill Eduction India pvt. Ltd"
+},
+{
+  "srNO" : 336,
+  "bookName" : "OpAmps & Linear Integrated Circuits",
+  "author" : "Ramakant A. Gaikwad",
+  "publisher" : "Pearson Education"
+},
+{
+  "srNO" : 337,
+  "bookName" : "Core Python Programming",
+  "author" : "Dr. R. Nageswar Rao",
+  "publisher" : "Dreamtech Press"
+},
+{
+  "srNO" : 338,
+  "bookName" : "Quantitative Aptitude",
+  "author" : "Dr. R. S. Aggrawal",
+  "publisher" : "Revised"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Edition"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "(S. Chand & Company)"
+},
+{
+  "srNO" : 339,
+  "bookName" : "Quantitative Aptitude",
+  "author" : "Dr. R. S. Aggrawal",
+  "publisher" : "Revised"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Edition"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "(S. Chand & Company)"
+},
+{
+  "srNO" : 340,
+  "bookName" : "Signal Systems & Transform",
+  "author" : "Charles L. Phillips",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "John Parr",
+  "publisher" : null
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Eve Riskin",
+  "publisher" : null
+},
+{
+  "srNO" : 341,
+  "bookName" : "Data Structures using ‘C’",
+  "author" : "Reema Thareja",
+  "publisher" : "Oxford university Press"
+},
+{
+  "srNO" : 342,
+  "bookName" : "Core Python Programming",
+  "author" : "Rao",
+  "publisher" : "Streamtech Press"
+},
+{
+  "srNO" : 343,
+  "bookName" : "Digital System Design",
+  "author" : "Roth John",
+  "publisher" : "Cengage Learning"
+},
+{
+  "srNO" : 344,
+  "bookName" : "E-Commerce & Business Communication",
+  "author" : "Urmi Datta",
+  "publisher" : "Oxford"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Neha Somani",
+  "publisher" : null
+},
+{
+  "srNO" : 345,
+  "bookName" : "Microwave & Radar Engineering",
+  "author" : "Dr. M. Kulkarni",
+  "publisher" : "Umesh Publications"
+},
+{
+  "srNO" : 346,
+  "bookName" : "The complete reference",
+  "author" : "Martin C. Brown",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 347,
+  "bookName" : "Antenna & Wave Propagation",
+  "author" : "K. D. Prasad",
+  "publisher" : "Satya Prakashan"
+},
+{
+  "srNO" : 348,
+  "bookName" : "Artificial Intelligence",
+  "author" : "Start Russell",
+  "publisher" : "Always learning Pearson dorling kindersley"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Peter Norving",
+  "publisher" : null
+},
+{
+  "srNO" : 349,
+  "bookName" : "Machine learning for big data",
+  "author" : "Jason Bell",
+  "publisher" : "Wiley"
+},
+{
+  "srNO" : 350,
+  "bookName" : "Cloud Computing",
+  "author" : "Anthony T. Velte",
+  "publisher" : "Mc Graw Hill Education"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Joby S. Velte",
+  "publisher" : null
+},
+{
+  "srNO" : 351,
+  "bookName" : "SQL & PLI SQL Black Book",
+  "author" : "Dr. P. S. Deshpande",
+  "publisher" : "Dreamtech Press"
+},
+{
+  "srNO" : 352,
+  "bookName" : "Optical Fiber Communication",
+  "author" : "Gerd Keiser",
+  "publisher" : "Tata Mc Graw Hill Education pvt. Ltd."
+},
+{
+  "srNO" : 353,
+  "bookName" : "Internet of Things",
+  "author" : "Arshdeep Baghga",
+  "publisher" : "Universities Press"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Vijay Madisetti",
+  "publisher" : null
+},
+{
+  "srNO" : 354,
+  "bookName" : "Cloud Computing",
+  "author" : "Barrie Sonsinsky",
+  "publisher" : "Wiley India pvt. Ltd."
+},
+{
+  "srNO" : 355,
+  "bookName" : "Data Analytics",
+  "author" : "Anil Maheshwari",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 356,
+  "bookName" : "Textbook of Nanoscience & Nanotechnology",
+  "author" : "B.S. Murthy",
+  "publisher" : "Universities Press-IIm"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Baldev Raj",
+  "publisher" : null
+},
+{
+  "srNO" : 357,
+  "bookName" : "Optical Fiber Communication",
+  "author" : "John M. Sepior",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 358,
+  "bookName" : "Electromagnetics",
+  "author" : "Kraus/Fleisch",
+  "publisher" : "Mc Graw Hill"
+},
+{
+  "srNO" : 359,
+  "bookName" : "Wireless Networks",
+  "author" : "Client Smith & Daniel Collins",
+  "publisher" : "Mc Graw Hill education"
+},
+{
+  "srNO" : 360,
+  "bookName" : "Digital Marketing",
+  "author" : "Prof. Seema Gupta",
+  "publisher" : "Mc Graw Hill Education"
+},
+{
+  "srNO" : 361,
+  "bookName" : "Embedded System Design",
+  "author" : "Frank Vabid/Tony Givargis",
+  "publisher" : "Wiley Student Edition"
+},
+{
+  "srNO" : 362,
+  "bookName" : "Neural Networks & learning machines",
+  "author" : "Simon Haykin",
+  "publisher" : "G. K. Publications"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Pvt. Ltd."
+},
+{
+  "srNO" : 363,
+  "bookName" : "Microwave Engineering",
+  "author" : "Annapurna Das",
+  "publisher" : "G. K. Publications"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Sisir K Das",
+  "publisher" : "Pvt. Ltd."
+},
+{
+  "srNO" : 364,
+  "bookName" : "Data Mining",
+  "author" : "Vipin Kumar",
+  "publisher" : "G. K. Publications"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Pvt. Ltd."
+},
+{
+  "srNO" : 365,
+  "bookName" : "Gate 2023",
+  "author" : "Vinit Garg",
+  "publisher" : "G. K. Publications"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Pvt. Ltd."
+},
+{
+  "srNO" : 366,
+  "bookName" : "Introduction to machine learning with python",
+  "author" : "Andreas C. Muller",
+  "publisher" : "Shroff publishers & Distributers pvt. Ltd."
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "& Sarah Guido",
+  "publisher" : null
+},
+{
+  "srNO" : 367,
+  "bookName" : "Introduction to embedded System",
+  "author" : "Shibu K. V.",
+  "publisher" : "Tata Mc Graw"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Hill education pvt. Ltd."
+},
+{
+  "srNO" : 368,
+  "bookName" : "Principles of Electromagnetic",
+  "author" : "Mathew N.O Saiku",
+  "publisher" : "OxFord University Press"
+},
+{
+  "srNO" : 369,
+  "bookName" : "Programming in ANSI ‘C’",
+  "author" : "E-Balaguruswamy",
+  "publisher" : "McGraw Hill Education"
+},
+{
+  "srNO" : 370,
+  "bookName" : "Wireless Communications",
+  "author" : "Theodore. S. Rappoport",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 371,
+  "bookName" : "Database System Concepts",
+  "author" : "Abraham Silber Schats",
+  "publisher" : "Mc Graw Hill Education"
+},
+{
+  "srNO" : 372,
+  "bookName" : "Digital Signal Processing",
+  "author" : "John G. Proakis",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 373,
+  "bookName" : "The 8051 microcontroller & Embedded System",
+  "author" : "Muhammad Ali Mazidi",
+  "publisher" : "Pearson"
+},
+{
+  "srNO" : 374,
+  "bookName" : "Electronic Devices & Circuits",
+  "author" : "A. P. Godse",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "U. A. Bakshi",
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 375,
+  "bookName" : "Antenna and Wave Propagation",
+  "author" : "Dr. Sachin Ruikar",
+  "publisher" : "Nirali Prakashan"
+},
+{
+  "srNO" : 376,
+  "bookName" : "Radiation & Microwave Techniques",
+  "author" : "Sandeep Wali",
+  "publisher" : "Tech-Max"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 377,
+  "bookName" : "Digital Communications",
+  "author" : "Leena R. Mehta",
+  "publisher" : "Tech-Neo"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 378,
+  "bookName" : "Fundamentals of Java Programming",
+  "author" : "Khushboo Shah",
+  "publisher" : "Techknowledge"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 379,
+  "bookName" : "Micro-Controller",
+  "author" : "Khushboo Shah",
+  "publisher" : "Techknowledge"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 380,
+  "bookName" : "Digital Communication",
+  "author" : "J. S. Katre",
+  "publisher" : "Techknowledge"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 381,
+  "bookName" : "Database Management",
+  "author" : "Mahesh Mali",
+  "publisher" : "Techknowledge"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 382,
+  "bookName" : "Digital Circuits",
+  "author" : "J. S. Katre",
+  "publisher" : "Techknowledge"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 383,
+  "bookName" : "Data Structures",
+  "author" : "Dilip Kumar Sultania",
+  "publisher" : "Techknowledge"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 384,
+  "bookName" : "Digital Signal Processing",
+  "author" : "Dr. R. K. Prasad",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 385,
+  "bookName" : "Digital Signal Processing",
+  "author" : "Dr. J. S. Chitode",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 386,
+  "bookName" : "Electronic Devices & Circuits",
+  "author" : "A.P. Ghodse U. A.",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Bakshi, S. Y. Tamboli",
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 387,
+  "bookName" : "Microcontroller",
+  "author" : "Dr. Dnyaneshwar S. Mantri,",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Ganesh V. Lohar",
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 388,
+  "bookName" : "Digital Signal Processing",
+  "author" : "Dr. J. S. Choitode",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Dr. V. K. Bairagi",
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 389,
+  "bookName" : "Digital Signal Processing",
+  "author" : "R. A. Barapate",
+  "publisher" : "Tech-Max"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 390,
+  "bookName" : "Digital Signal Processing",
+  "author" : "Dr. Raj Kishor Prasad",
+  "publisher" : "Nirali Prakashan"
+},
+{
+  "srNO" : 391,
+  "bookName" : "Basic Electronics Engineering",
+  "author" : "A.P. Godse",
+  "publisher" : "Technical"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "U. A. Bakshi",
+  "publisher" : "Publications"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "Dr. P. B. Mane",
+  "publisher" : null
+},
+{
+  "srNO" : 392,
+  "bookName" : "Basic Electronics Engineering",
+  "author" : "J. S. Katre",
+  "publisher" : "Techknowledge"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publications"
+},
+{
+  "srNO" : 393,
+  "bookName" : "Digital Signal Processing",
+  "author" : "R. A. Barapate",
+  "publisher" : "Tech-Neo"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publication"
+},
+{
+  "srNO" : 394,
+  "bookName" : "Basic Electronics Engineering",
+  "author" : "J. S. Katre",
+  "publisher" : "Tech-Max Publication"
+},
+{
+  "srNO" : 395,
+  "bookName" : "Electronic Product Design",
+  "author" : "V. S. Bagad",
+  "publisher" : "Tech-Max Publication"
+},
+{
+  "srNO" : 396,
+  "bookName" : "Internet of things",
+  "author" : "Piyush A. Sonewar",
+  "publisher" : "Tech-New"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : null,
+  "publisher" : "Publication"
+},
+{
+  "srNO" : 397,
+  "bookName" : "Digital Signal Processing",
+  "author" : "Decode",
+  "publisher" : "Technical Publications"
+},
+{
+  "srNO" : 398,
+  "bookName" : "Digital Signal Processing",
+  "author" : "Dhananjay K. Theckedath",
+  "publisher" : "Tech-knowledge"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "S. Gopal",
+  "publisher" : "Publication"
+},
+{
+  "srNO" : 399,
+  "bookName" : "PLC and Automation",
+  "author" : "S. B. Jagtap",
+  "publisher" : "Nirali"
+},
+{
+  "srNO" : null,
+  "bookName" : null,
+  "author" : "V. M. Sordar",
+  "publisher" : "Prakashan"
+},
+{
+  "srNO" : 400,
+  "bookName" : "Electronic Devices and Circuits",
+  "author" : "Tech-Neo Publications Prof. G. Vakil",
+  "publisher" : "Tech Neo Publications"
+},
+{
+  "srNO" : 401,
+  "bookName" : "Manual of Designs Practice & Procedure",
+  "author" : "IP Intellectual Property India",
+  "publisher" : "Tech Neo Publications"
+},
+{
+  "srNO" : 402,
+  "bookName" : "Embedded/Real time systems Black Book TM",
+  "author" : "Dr. KV. K. K. Prasad",
+  "publisher" : "Breamtech Press"
+}
+]
+}
