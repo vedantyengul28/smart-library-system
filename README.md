@@ -1,0 +1,1 @@
+entc smart library
