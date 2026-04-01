@@ -11,7 +11,7 @@ const Cart = ({ user }) => {
   const fetchData = async () => {
     try {
       const response = await axios.get(
-        `http://localhost:5000/booksInCart/${user.username}`
+        `${import.meta.env.VITE_API_URL}/booksInCart/${user.username}`
       );
       setData(response.data.books || []);
     } catch (error) {
@@ -23,7 +23,7 @@ const Cart = ({ user }) => {
 
   const proceedCheckout = async () => {
     try {
-      await axios.post(`http://localhost:5000/checkout`, { username: user.username });
+      await axios.post(`${import.meta.env.VITE_API_URL}/checkout`, { username: user.username });
       toast.success("Checkout successful!");
       window.location.href = "/home";
     } catch (error) {
@@ -33,7 +33,7 @@ const Cart = ({ user }) => {
 
   const removeFromCart = async (isbn) => {
     try {
-      await axios.post(`http://localhost:5000/removeFromCart`, { 
+      await axios.post(`${import.meta.env.VITE_API_URL}/removeFromCart`, { 
         username: user.username, 
         isbn 
       });

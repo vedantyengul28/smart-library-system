@@ -21,13 +21,13 @@ const LibrarianDashboard = () => {
         setLoading(true);
         try {
             if (activeTab === 'requests') {
-                const res = await axios.get('http://localhost:5000/requests/all');
+                const res = await axios.get('${import.meta.env.VITE_API_URL}/requests/all');
                 setRequests(res.data);
             } else if (activeTab === 'issued') {
-                const res = await axios.get('http://localhost:5000/transactions/all');
+                const res = await axios.get('${import.meta.env.VITE_API_URL}/transactions/all');
                 setTransactions(res.data);
             } else if (activeTab === 'overdue') {
-                const res = await axios.get('http://localhost:5000/transactions/overdue');
+                const res = await axios.get('${import.meta.env.VITE_API_URL}/transactions/overdue');
                 setOverdue(res.data);
             }
         } catch (err) {
@@ -46,7 +46,7 @@ const LibrarianDashboard = () => {
     const handleStatusUpdate = async (requestId, status, remarks) => {
         try {
             console.log("Updating request:", requestId, status, remarks);
-            await axios.post('http://localhost:5000/requests/update', { requestId, status, remarks });
+            await axios.post('${import.meta.env.VITE_API_URL}/requests/update', { requestId, status, remarks });
             toast.success(`Request ${status.toLowerCase()} successfully`);
             
             // Refresh the list immediately
@@ -63,8 +63,8 @@ const LibrarianDashboard = () => {
 
     const handleIssueBook = async (userId, bookId, requestId) => {
         try {
-            await axios.post('http://localhost:5000/issueBook', { userId, bookId });
-            await axios.post('http://localhost:5000/requests/update', { requestId, status: 'Completed', remarks: 'Book issued' });
+            await axios.post('${import.meta.env.VITE_API_URL}/issueBook', { userId, bookId });
+            await axios.post('${import.meta.env.VITE_API_URL}/requests/update', { requestId, status: 'Completed', remarks: 'Book issued' });
             toast.success("Book issued successfully");
             fetchData();
         } catch (err) {
@@ -74,7 +74,7 @@ const LibrarianDashboard = () => {
 
     const handleReturnBook = async (transactionId) => {
         try {
-            const res = await axios.post('http://localhost:5000/returnBook', { transactionId });
+            const res = await axios.post('${import.meta.env.VITE_API_URL}/returnBook', { transactionId });
             toast.success("Book returned successfully");
             if (res.data.fine > 0) toast.info(`Late fine: ₹${res.data.fine}`);
             fetchData();

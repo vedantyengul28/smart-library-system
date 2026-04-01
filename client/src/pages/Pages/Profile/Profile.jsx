@@ -14,7 +14,7 @@ const Profile = ({ user }) => {
 
   const fetchUserData = async () => {
     try {
-      const res = await axios.get(`http://localhost:5000/userDetail/${user.uniqueId}`);
+      const res = await axios.get(`${import.meta.env.VITE_API_URL}/userDetail/${user.uniqueId}`);
       setUserData(res.data);
     } catch (err) {
       toast.error("Error fetching user data");

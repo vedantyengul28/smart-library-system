@@ -30,7 +30,7 @@ const StudentDashboard = ({ user }) => {
 
     const fetchUserDetails = async () => {
         try {
-            const res = await axios.get(`http://localhost:5000/userDetail/${user.uniqueId}`);
+            const res = await axios.get(`${import.meta.env.VITE_API_URL}/userDetail/${user.uniqueId}`);
             setNotifications(res.data.notifications || []);
             setBorrowed(res.data.borrowed || []);
         } catch (err) {}
@@ -38,7 +38,7 @@ const StudentDashboard = ({ user }) => {
 
     const fetchRecommendations = async () => {
         try {
-            const res = await axios.get('http://localhost:5000/recommendations');
+            const res = await axios.get('${import.meta.env.VITE_API_URL}/recommendations');
             setRecommendations(res.data);
         } catch (err) {}
     };
@@ -46,7 +46,7 @@ const StudentDashboard = ({ user }) => {
     const fetchBooks = async () => {
         setLoading(true);
         try {
-            const res = await axios.get(`http://localhost:5000/allBook`, {
+            const res = await axios.get(`${import.meta.env.VITE_API_URL}/allBook`, {
                 params: { search, category, sort, page, limit: 12 }
             });
             setBooks(res.data.books);
@@ -61,14 +61,14 @@ const StudentDashboard = ({ user }) => {
 
     const fetchRequests = async () => {
         try {
-            const res = await axios.get('http://localhost:5000/requests/student');
+            const res = await axios.get('${import.meta.env.VITE_API_URL}/requests/student');
             setRequests(res.data);
         } catch (err) {}
     };
 
     const handleRequest = async (bookId) => {
         try {
-            const res = await axios.post('http://localhost:5000/request', { bookId });
+            const res = await axios.post('${import.meta.env.VITE_API_URL}/request', { bookId });
             toast.success(res.data.msg);
             fetchRequests();
         } catch (err) {

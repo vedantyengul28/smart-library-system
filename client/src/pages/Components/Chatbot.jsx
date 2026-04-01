@@ -29,7 +29,7 @@ const Chatbot = () => {
         setIsLoading(true);
 
         try {
-            const response = await axios.post('http://localhost:5000/api/chatbot', { message: userMessage });
+            const response = await axios.post('${import.meta.env.VITE_API_URL}/api/chatbot', { message: userMessage });
             const botReply = response.data.reply || "I'm sorry, I couldn't process that request.";
             setMessages(prev => [...prev, { text: botReply, isBot: true }]);
         } catch (error) {

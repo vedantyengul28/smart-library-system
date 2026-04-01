@@ -1,5 +1,6 @@
 |-- books_data.json
 |-- client
+    |-- .env
     |-- .gitignore
     |-- ERESOLVE
     |-- package-lock.json

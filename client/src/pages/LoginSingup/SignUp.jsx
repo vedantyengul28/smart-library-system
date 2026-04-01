@@ -18,7 +18,7 @@ const SignUp = () => {
 
   const submitForm = async () => {
     try {
-      const res = await axios.post("http://localhost:5000/register", formData);
+      const res = await axios.post("${import.meta.env.VITE_API_URL}/register", formData);
       if (res.status === 200) {
         toast.success("Registration Successful! Please Login.");
         setTimeout(() => window.location.href = "/signin", 2000);

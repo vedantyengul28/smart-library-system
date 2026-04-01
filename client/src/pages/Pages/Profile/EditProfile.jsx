@@ -19,7 +19,7 @@ const EditProfile = () => {
     const fetchData = async () => {
       try {
         const response = await axios.get(
-          `http://localhost:5000/userDetail/${id}`
+          `${import.meta.env.VITE_API_URL}/userDetail/${id}`
         );
         setUser(response.data);
         setData({
@@ -43,7 +43,7 @@ const EditProfile = () => {
 
   const submitForm = async () => {
     try {
-      await axios.post(`http://localhost:5000/updateUser`, data);
+      await axios.post(`${import.meta.env.VITE_API_URL}/updateUser`, data);
       toast.success("Profile updated successfully");
       setTimeout(() => {
         window.location.href = "/home";

@@ -8,7 +8,7 @@ const BorrowList = () => {
 
   const fetchData = async () => {
     try {
-      const response = await axios.get("http://localhost:5000/borrowedBooks");
+      const response = await axios.get("${import.meta.env.VITE_API_URL}/borrowedBooks");
       setData(response.data);
     } catch (err) {
       console.error(err);
@@ -23,7 +23,7 @@ const BorrowList = () => {
 
   const handleReturn = async (uniqueId, isbn) => {
     try {
-      const res = await axios.post('http://localhost:5000/returnBooks', { uniqueId, isbn });
+      const res = await axios.post('${import.meta.env.VITE_API_URL}/returnBooks', { uniqueId, isbn });
       toast.success(res.data.msg);
       if (res.data.fine > 0) {
         toast.info(`Late fine calculated: ₹${res.data.fine}`);

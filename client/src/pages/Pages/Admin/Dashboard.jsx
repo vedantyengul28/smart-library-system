@@ -25,7 +25,7 @@ const AdminDashboard = () => {
 
     const fetchStats = async () => {
         try {
-            const res = await axios.get('http://localhost:5000/admin-stats');
+            const res = await axios.get('${import.meta.env.VITE_API_URL}/admin-stats');
             setStats(res.data);
         } catch (err) {
             toast.error("Error fetching stats");
@@ -34,7 +34,7 @@ const AdminDashboard = () => {
 
     const fetchBooks = async () => {
         try {
-            const res = await axios.get('http://localhost:5000/allBook?limit=100');
+            const res = await axios.get('${import.meta.env.VITE_API_URL}/allBook?limit=100');
             setBooks(res.data.books);
         } catch (err) {
             toast.error("Error fetching books");
@@ -43,7 +43,7 @@ const AdminDashboard = () => {
 
     const fetchUsers = async () => {
         try {
-            const res = await axios.get('http://localhost:5000/allUser');
+            const res = await axios.get('${import.meta.env.VITE_API_URL}/allUser');
             setUsers(res.data);
         } catch (err) {
             toast.error("Error fetching users");

@@ -16,7 +16,7 @@ const Lists = ({ user }) => {
   const fetchData = async () => {
     setLoading(true);
     try {
-      const res = await axios.get(`http://localhost:5000/allBook`, {
+      const res = await axios.get(`${import.meta.env.VITE_API_URL}/allBook`, {
         params: { page, search, genre, limit: 8 }
       });
       setBooks(res.data.books);
@@ -39,7 +39,7 @@ const Lists = ({ user }) => {
       return;
     }
     try {
-      await axios.post(`http://localhost:5000/addToCart`, {
+      await axios.post(`${import.meta.env.VITE_API_URL}/addToCart`, {
         username: user.username,
         books: selectedBooks
       });
