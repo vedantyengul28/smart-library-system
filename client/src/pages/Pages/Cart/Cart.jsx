@@ -1,100 +1,120 @@
 import axios from "axios";
 import React, { useEffect, useState } from "react";
-import { Trash2, ShoppingBag } from "lucide-react";
+import { Clock, CheckCircle, XCircle, BookOpen } from "lucide-react";
 import { toast } from "react-toastify";
 import "../../Assets/css/cart.css";
 
 const Cart = ({ user }) => {
-  const [data, setData] = useState([]);
+  const [requests, setRequests] = useState([]);
   const [isLoading, setIsLoading] = useState(true);
+  const [error, setError] = useState(null);
 
-  const fetchData = async () => {
+  const fetchRequests = async () => {
     try {
-      const response = await axios.get(
-        `${import.meta.env.VITE_API_URL}/booksInCart/${user.username}`
-      );
-      setData(response.data.books || []);
+      console.log('=== Fetching Student Requests ===');
+      setError(null);
+
+      // Fetch ONLY Requests Data
+      const requestsRes = await axios.get('https://smart-library-system-bhoy.onrender.com/requests/student');
+      console.log('Student Requests from server:', requestsRes.data);
+      setRequests(requestsRes.data || []);
+
     } catch (error) {
-      console.error(error);
+      console.error('Error fetching requests:', error);
+      setError(error.response?.data?.msg || error.message);
+      toast.error('Failed to load your requests');
     } finally {
       setIsLoading(false);
     }
   };
 
-  const proceedCheckout = async () => {
-    try {
-      await axios.post(`${import.meta.env.VITE_API_URL}/checkout`, { username: user.username });
-      toast.success("Checkout successful!");
-      window.location.href = "/home";
-    } catch (error) {
-      toast.error("Checkout failed");
+  const formatDate = (dateString) => {
+    if (!dateString) return "N/A";
+    return new Date(dateString).toLocaleDateString(undefined, {
+      month: 'long',
+      day: 'numeric',
+      year: 'numeric'
+    });
+  };
+
+  const getStatusBadgeClass = (status) => {
+    switch (status.toLowerCase()) {
+      case 'approved': return 'status-approved';
+      case 'rejected': return 'status-rejected';
+      case 'pending': return 'status-pending';
+      default: return '';
     }
   };
 
-  const removeFromCart = async (isbn) => {
-    try {
-      await axios.post(`${import.meta.env.VITE_API_URL}/removeFromCart`, { 
-        username: user.username, 
-        isbn 
-      });
-      toast.info("Removed from cart");
-      fetchData();
-    } catch (error) {
-      toast.error("Failed to remove item");
+  const getStatusIcon = (status) => {
+    switch (status.toLowerCase()) {
+      case 'approved': return <CheckCircle size={16} />;
+      case 'rejected': return <XCircle size={16} />;
+      case 'pending': return <Clock size={16} />;
+      default: return null;
     }
   };
 
   useEffect(() => {
-    fetchData();
+    fetchRequests();
   }, []);
 
-  if (isLoading) return <div className="loader">Loading your cart...</div>;
+  if (isLoading) return <div className="loader">Loading your requests...</div>;
+
+  if (error) return <div className="error-container">Error loading requests: {error}</div>;
 
   return (
     <div className="cart-container">
       <div className="cart-header">
-        <h1><ShoppingBag /> Your Cart</h1>
-        {data.length > 0 && (
-          <button className="add-btn-v2" onClick={proceedCheckout}>
-            Proceed to Checkout
-          </button>
-        )}
+        <h1><BookOpen /> My Requests</h1>
       </div>
 
-      {data.length === 0 ? (
-        <div className="empty-cart">
-          <img
-            style={{ width: "200px" }}
-            src="https://raw.githubusercontent.com/AnuragRoshan/images/2da16323d0b50258ee4a9f8ffe0ec96bf73ed0b9/undraw_happy_music_g6wc.svg"
-            alt="empty cart"
-          />
-          <h2>Your cart is empty. Add some books to get started!</h2>
-        </div>
-      ) : (
-        <div className="cart-items">
-          {data.map((book, i) => (
-            <div key={i} className="cart-item">
-              <img
-                className="cart-item-img"
-                src="https://covers.openlibrary.org/b/isbn/1933988746-L.jpg"
-                alt={book.Title}
-              />
-              <div className="cart-item-info">
-                <h3>{book.Title}</h3>
-                <p>by {book.Author}</p>
-                <p>ISBN: {book.ISBN}</p>
+      {/* Book Requests Section ONLY */}
+      <div className="requests-section">
+        {requests.length === 0 ? (
+          <div className="empty-requests">
+            <p>You haven't made any book requests yet.</p>
+          </div>
+        ) : (
+            <div className="requests-list">
+              {requests.map((req) => (
+                <div key={req._id} className="request-card-v2">
+                  <div className="request-info-v2">
+                    <img 
+                    src={req.book?.image || "/book-covers/defaultCover.png"}
+                    alt="Book Cover"
+                    className="request-book-cover"
+                    onError={(e) => { e.target.src = "/book-covers/defaultCover.png" }}
+                  />
+                  <div className="book-main-info">
+                    <h3>{req.book?.bookName || req.book?.Title || "Unknown Book"}</h3>
+                    <p className="author">by {req.book?.author || req.book?.Author || "Unknown Author"}</p>
+                    <div className="request-meta">
+                      <span className="req-date">Requested on: {formatDate(req.requestDate || req.createdAt)}</span>
+                      {req.approvalDate && (
+                        <span className="req-date">Updated on: {formatDate(req.approvalDate)}</span>
+                      )}
+                    </div>
+                  </div>
+                </div>
+
+                <div className="request-status-v2">
+                  <div className={`status-badge-v2 ${getStatusBadgeClass(req.status)}`}>
+                    {getStatusIcon(req.status)}
+                    <span>{req.status}</span>
+                  </div>
+                  {req.status === 'Approved' && (
+                    <p className="status-msg success">Ready for Collection</p>
+                  )}
+                  {req.status === 'Rejected' && (
+                    <p className="status-msg danger">Request Declined by Librarian</p>
+                  )}
+                </div>
               </div>
-              <button 
-                className="remove-cart-btn" 
-                onClick={() => removeFromCart(book.ISBN)}
-                title="Remove from cart"
-              >
-                <Trash2 size={20} />
-              </button>
-            </div>
-          ))}
-        </div>
-      )}
+            ))}
+          </div>
+        )}
+      </div>
     </div>
   );
 };

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
-import { Book, Search, Bell, Clock, Info, ShoppingCart, Star, TrendingUp, Filter, SortAsc } from 'lucide-react';
+import { Book, Search, Bell, Clock, Info, ShoppingCart, Star, TrendingUp, Filter, SortAsc, X, User, Building, Calendar, BookOpen } from 'lucide-react';
 import { toast } from 'react-toastify';
 import { motion, AnimatePresence } from 'framer-motion';
 import './Dashboard.css';
@@ -15,11 +15,51 @@ const StudentDashboard = ({ user }) => {
     const [requests, setRequests] = useState([]);
     const [notifications, setNotifications] = useState(user.notifications || []);
     const [borrowed, setBorrowed] = useState(user.borrowed || []);
+    const [selectedBookDetails, setSelectedBookDetails] = useState(null);
     
     // Pagination states
     const [page, setPage] = useState(1);
     const [totalPages, setTotalPages] = useState(1);
     const [totalBooks, setTotalBooks] = useState(0);
+    const [totalCopies, setTotalCopies] = useState(0);
+
+    const BOOKS_PER_PAGE = 20;
+
+    const getPaginationNumbers = () => {
+        const pageNumbers = [];
+        const showAround = 2;
+
+        if (totalPages <= 10) {
+            for (let i = 1; i <= totalPages; i++) {
+                pageNumbers.push(i);
+            }
+            return pageNumbers;
+        }
+
+        if (page <= 5) {
+            for (let i = 1; i <= 6; i++) {
+                pageNumbers.push(i);
+            }
+            pageNumbers.push('...');
+            pageNumbers.push(totalPages);
+        } else if (page >= totalPages - 4) {
+            pageNumbers.push(1);
+            pageNumbers.push('...');
+            for (let i = totalPages - 5; i <= totalPages; i++) {
+                pageNumbers.push(i);
+            }
+        } else {
+            pageNumbers.push(1);
+            pageNumbers.push('...');
+            for (let i = page - showAround; i <= page + showAround; i++) {
+                pageNumbers.push(i);
+            }
+            pageNumbers.push('...');
+            pageNumbers.push(totalPages);
+        }
+
+        return pageNumbers;
+    };
 
     useEffect(() => {
         fetchBooks();
@@ -30,7 +70,7 @@ const StudentDashboard = ({ user }) => {
 
     const fetchUserDetails = async () => {
         try {
-            const res = await axios.get(`${import.meta.env.VITE_API_URL}/userDetail/${user.uniqueId}`);
+            const res = await axios.get(`https://smart-library-system-bhoy.onrender.com/userDetail/${user.uniqueId}`);
             setNotifications(res.data.notifications || []);
             setBorrowed(res.data.borrowed || []);
         } catch (err) {}
@@ -38,7 +78,7 @@ const StudentDashboard = ({ user }) => {
 
     const fetchRecommendations = async () => {
         try {
-            const res = await axios.get('${import.meta.env.VITE_API_URL}/recommendations');
+            const res = await axios.get('https://smart-library-system-bhoy.onrender.com/recommendations');
             setRecommendations(res.data);
         } catch (err) {}
     };
@@ -46,12 +86,13 @@ const StudentDashboard = ({ user }) => {
     const fetchBooks = async () => {
         setLoading(true);
         try {
-            const res = await axios.get(`${import.meta.env.VITE_API_URL}/allBook`, {
-                params: { search, category, sort, page, limit: 12 }
+            const res = await axios.get(`https://smart-library-system-bhoy.onrender.com/allBook`, {
+                params: { search, category, sort, page, limit: BOOKS_PER_PAGE }
             });
             setBooks(res.data.books);
             setTotalPages(res.data.totalPages);
             setTotalBooks(res.data.totalBooks);
+            setTotalCopies(res.data.totalCopies);
         } catch (err) {
             toast.error("Error fetching books");
         } finally {
@@ -61,19 +102,26 @@ const StudentDashboard = ({ user }) => {
 
     const fetchRequests = async () => {
         try {
-            const res = await axios.get('${import.meta.env.VITE_API_URL}/requests/student');
+            const res = await axios.get('https://smart-library-system-bhoy.onrender.com/requests/student');
             setRequests(res.data);
         } catch (err) {}
     };
 
     const handleRequest = async (bookId) => {
         try {
-            const res = await axios.post('${import.meta.env.VITE_API_URL}/request', { bookId });
+            const res = await axios.post('https://smart-library-system-bhoy.onrender.com/request', { bookId });
             toast.success(res.data.msg);
             fetchRequests();
+            if (selectedBookDetails) setSelectedBookDetails(null);
         } catch (err) {
             toast.error(err.response?.data?.msg || "Request failed");
         }
+    };
+
+    const formatDate = (dateString) => {
+        if (!dateString) return "";
+        const options = { month: 'long', day: 'numeric', year: 'numeric' };
+        return new Date(dateString).toLocaleDateString(undefined, options);
     };
 
     const calculateFine = (dueDate) => {
@@ -94,7 +142,8 @@ const StudentDashboard = ({ user }) => {
             <div className="welcome-banner">
                 <div className="banner-content">
                     <h1>Hello, {user.name}! 👋</h1>
-                    <p>What would you like to learn today? Search through 300+ ENTC technical resources.</p>
+                    <p>TSSM BSCOER</p>
+                    <p>What would you like to learn today? Search through our extensive collection.</p>
                     <div className="search-box">
                         <Search size={20} />
                         <input 
@@ -113,6 +162,20 @@ const StudentDashboard = ({ user }) => {
                     <div className="mini-stat">
                         <Bell size={18} />
                         <span>{notifications.filter(n => !n.read).length} Alerts</span>
+                    </div>
+                </div>
+            </div>
+
+            <div className="total-books-available-banner">
+                <div className="badge-container">
+                    <div className="badge-item">
+                        <Book size={20} className="text-primary" />
+                        <span className="count-text">Unique Books: <strong>{totalBooks}</strong></span>
+                    </div>
+                    <div className="badge-divider"></div>
+                    <div className="badge-item">
+                        <ShoppingCart size={20} className="text-primary" />
+                        <span className="count-text">Total Copies Available: <strong>{totalCopies}</strong></span>
                     </div>
                 </div>
             </div>
@@ -144,7 +207,7 @@ const StudentDashboard = ({ user }) => {
 
                     {borrowed.length > 0 && (
                         <div className="borrowed-section-mini">
-                            <h2>My Active Loans</h2>
+                            <h2>My Active Fines</h2>
                             <div className="borrowed-grid-mini">
                                 {borrowed.map((book, i) => {
                                     const fine = calculateFine(book.dueDate);
@@ -165,7 +228,7 @@ const StudentDashboard = ({ user }) => {
                     <div className="section-header explorer-header-v3">
                         <div className="title-area">
                             <h2>Explore Books</h2>
-                            <p className="total-count">Showing {Math.min((page-1)*12 + 1, totalBooks)}–{Math.min(page*12, totalBooks)} of {totalBooks} books</p>
+                            <p className="total-count">Showing {Math.min((page - 1) * BOOKS_PER_PAGE + 1, totalBooks)}–{Math.min(page * BOOKS_PER_PAGE, totalBooks)} of {totalBooks} books</p>
                         </div>
                         <div className="explorer-controls">
                             <div className="filter-pill">
@@ -215,27 +278,159 @@ const StudentDashboard = ({ user }) => {
                                             exit={{ opacity: 0 }}
                                             key={book._id} 
                                             className="book-card-v2"
+                                            onClick={() => {
+                                                setSelectedBookDetails(book);
+                                                document.body.style.overflow = 'hidden';
+                                            }}
                                         >
-                                            <div className="book-badge">{book.subject}</div>
-                                            <h3>{book.title}</h3>
-                                            <p className="author">by {book.author}</p>
-                                            <div className="book-footer">
-                                                <span className={`status-pill ${book.ItemCount > 0 ? 'available' : 'unavailable'}`}>
-                                                    {book.ItemCount > 0 ? 'Available' : 'Out of Stock'}
-                                                </span>
-                                                <button 
-                                                    className="request-btn"
-                                                    disabled={book.ItemCount <= 0}
-                                                    onClick={() => handleRequest(book._id)}
-                                                >
-                                                    Request
-                                                </button>
+                                            <div className="book-card-content">
+                                                <div className="book-image-container">
+                                                    <img
+                                                        src={book.image || "/book-covers/defaultCover.png"}
+                                                        alt={book.title}
+                                                        className="book-cover-img"
+                                                        onError={(e) => { e.target.src = "/book-covers/defaultCover.png"; }}
+                                                    />
+                                                    <div className="book-badge">{book.subject}</div>
+                                                </div>
+                                                <div className="book-details">
+                                                    <h3>{book.title}</h3>
+                                                    <p className="author">by {book.author}</p>
+                                                    <p className="description">{book.description}</p>
+                                                    <div className="book-footer-v2">
+                                                        <div className="availability-info">
+                                                            <span className="copies-badge-mini">Available Copies: {book.availableCopies}</span>
+                                                            <span className={`status-pill ${book.availableCopies > 0 ? 'available' : 'unavailable'}`}>
+                                                                {book.availableCopies > 0 ? 'Available' : 'Currently Unavailable'}
+                                                            </span>
+                                                        </div>
+                                                        <button
+                                                            className="request-btn-mini"
+                                                            disabled={book.availableCopies <= 0}
+                                                            onClick={(e) => {
+                                                                e.stopPropagation();
+                                                                handleRequest(book._id);
+                                                            }}
+                                                        >
+                                                            Request
+                                                        </button>
+                                                    </div>
+                                                </div>
                                             </div>
                                         </motion.div>
                                     ))}
                                 </AnimatePresence>
                             </div>
-                            
+
+                                    {/* Book Details Modal */}
+                                    <AnimatePresence>
+                                        {selectedBookDetails && (
+                                            <motion.div
+                                                initial={{ opacity: 0 }}
+                                                animate={{ opacity: 1 }}
+                                                exit={{ opacity: 0 }}
+                                                className="modal-overlay"
+                                                onClick={() => {
+                                                    setSelectedBookDetails(null);
+                                                    document.body.style.overflow = 'unset';
+                                                }}
+                                            >
+                                                <motion.div
+                                                    initial={{ scale: 0.9, opacity: 0, y: 30 }}
+                                                    animate={{ scale: 1, opacity: 1, y: 0 }}
+                                                    exit={{ scale: 0.9, opacity: 0, y: 30 }}
+                                                    className="book-modal-v2"
+                                                    onClick={e => e.stopPropagation()}
+                                                >
+                                                    <button className="close-modal-v2" onClick={() => {
+                                                        setSelectedBookDetails(null);
+                                                        document.body.style.overflow = 'unset';
+                                                    }}>
+                                                        <X size={24} />
+                                                    </button>
+
+                                                    <div className="modal-body-v2">
+                                                        <div className="modal-left-v2">
+                                                            <div className="modal-cover-wrapper">
+                                                                <img
+                                                                    src={selectedBookDetails.image || "/book-covers/defaultCover.png"}
+                                                                    alt={selectedBookDetails.title}
+                                                                    onError={(e) => { e.target.src = "/book-covers/defaultCover.png"; }}
+                                                                />
+                                                            </div>
+                                                        </div>
+
+                                                        <div className="modal-right-v2">
+                                                            <div className="modal-scroll-content">
+                                                                <div className="modal-header-v2">
+                                                                    <div className="modal-badges-v2">
+                                                                        <span className="badge-v2 genre">{selectedBookDetails.subject}</span>
+                                                                        <span className="badge-v2 copies">Available Copies: {selectedBookDetails.availableCopies}</span>
+                                                                        <span className={`badge-v2 status ${selectedBookDetails.availableCopies > 0 ? 'available' : 'unavailable'}`}>
+                                                                            {selectedBookDetails.availableCopies > 0 ? 'Available' : 'Currently Unavailable'}
+                                                                        </span>
+                                                                    </div>
+                                                                    <h1>{selectedBookDetails.title}</h1>
+                                                                    <div className="modal-meta-v2">
+                                                                        <span><User size={18} /> {selectedBookDetails.author}</span>
+                                                                        {selectedBookDetails.availableCopies === 0 && (
+                                                                            <span className="available-date-v2">
+                                                                                <Calendar size={18} /> Available After: {formatDate(selectedBookDetails.nextAvailableDate)}
+                                                                            </span>
+                                                                        )}
+                                                                    </div>
+                                                                </div>
+
+                                                                <div className="modal-info-grid-v2">
+                                                                    <div className="info-item-v2">
+                                                                        <div className="info-icon"><Building size={20} /></div>
+                                                                        <div className="info-text">
+                                                                            <label>Publisher</label>
+                                                                            <p>{selectedBookDetails.publisher || "N/A"}</p>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div className="info-item-v2">
+                                                                        <div className="info-icon"><BookOpen size={20} /></div>
+                                                                        <div className="info-text">
+                                                                            <label>Availability</label>
+                                                                            <p className={selectedBookDetails.availableCopies > 0 ? "success" : "danger"}>
+                                                                                {selectedBookDetails.availableCopies > 0 ? "Ready to Borrow" : "Currently Out"}
+                                                                            </p>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div className="info-item-v2">
+                                                                        <div className="info-icon"><ShoppingCart size={20} /></div>
+                                                                        <div className="info-text">
+                                                                            <label>Inventory</label>
+                                                                            <p>{selectedBookDetails.availableCopies} Copies Left</p>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+
+                                                                <div className="modal-description-v2">
+                                                                    <h3>About the Book</h3>
+                                                                    <div className="description-text">
+                                                                        {selectedBookDetails.description}
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+
+                                                            <div className="modal-footer-v2">
+                                                                <button
+                                                                    className={`request-action-btn ${selectedBookDetails.availableCopies === 0 ? 'disabled' : ''}`}
+                                                                    disabled={selectedBookDetails.availableCopies === 0}
+                                                                    onClick={() => handleRequest(selectedBookDetails._id)}
+                                                                >
+                                                                    {selectedBookDetails.availableCopies > 0 ? "Request to Borrow Now" : "Currently Unavailable"}
+                                                                </button>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </motion.div>
+                                            </motion.div>
+                                        )}
+                                    </AnimatePresence>
+
                             {totalPages > 1 && (
                                 <div className="pagination-v2">
                                     <button 
@@ -246,14 +441,20 @@ const StudentDashboard = ({ user }) => {
                                         Previous
                                     </button>
                                     <div className="page-numbers">
-                                        {[...Array(totalPages)].map((_, i) => (
-                                            <button 
-                                                key={i+1} 
-                                                onClick={() => setPage(i+1)}
-                                                className={`page-num ${page === i+1 ? 'active' : ''}`}
-                                            >
-                                                {i+1}
-                                            </button>
+                                                {getPaginationNumbers().map((num, index) => (
+                                                    num === '...' ? (
+                                                        <span key={`ellipsis-${index}`} className="pagination-ellipsis">
+                                                            ...
+                                                        </span>
+                                                    ) : (
+                                                        <button 
+                                                        key={num}
+                                                        onClick={() => setPage(num)}
+                                                        className={`page-num ${page === num ? 'active' : ''}`}
+                                                    >
+                                                        {num}
+                                                    </button>
+                                                )
                                         ))}
                                     </div>
                                     <button 
@@ -271,9 +472,9 @@ const StudentDashboard = ({ user }) => {
 
                 <div className="sidebar">
                     <div className="sidebar-card">
-                        <h3>Active Loans & Fines</h3>
+                        <h3>Active Fines & Fines</h3>
                         <div className="request-list">
-                            {requests.filter(r => r.status === 'Approved').length === 0 ? <p className="empty">No active loans</p> : (
+                            {requests.filter(r => r.status === 'Approved').length === 0 ? <p className="empty">No active Fines</p> : (
                                 requests.filter(r => r.status === 'Approved').map(req => (
                                     <div key={req._id} className={`request-item ${req.fine > 0 ? 'overdue-item' : 'active-item'}`}>
                                         <div className="req-info">

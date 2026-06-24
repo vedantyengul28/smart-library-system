@@ -25,7 +25,7 @@ const AdminDashboard = () => {
 
     const fetchStats = async () => {
         try {
-            const res = await axios.get('${import.meta.env.VITE_API_URL}/admin-stats');
+            const res = await axios.get('https://smart-library-system-bhoy.onrender.com/admin-stats');
             setStats(res.data);
         } catch (err) {
             toast.error("Error fetching stats");
@@ -34,7 +34,7 @@ const AdminDashboard = () => {
 
     const fetchBooks = async () => {
         try {
-            const res = await axios.get('${import.meta.env.VITE_API_URL}/allBook?limit=100');
+            const res = await axios.get('https://smart-library-system-bhoy.onrender.com/allBook?limit=100');
             setBooks(res.data.books);
         } catch (err) {
             toast.error("Error fetching books");
@@ -43,7 +43,7 @@ const AdminDashboard = () => {
 
     const fetchUsers = async () => {
         try {
-            const res = await axios.get('${import.meta.env.VITE_API_URL}/allUser');
+            const res = await axios.get('https://smart-library-system-bhoy.onrender.com/allUser');
             setUsers(res.data);
         } catch (err) {
             toast.error("Error fetching users");
@@ -129,7 +129,7 @@ const AdminDashboard = () => {
                 <div className="stat-card-v2 yellow">
                     <div className="stat-icon"><BookOpen size={24} /></div>
                     <div className="stat-info">
-                        <h3>Active Loans</h3>
+                        <h3>Active Fines</h3>
                         <p className="stat-value">{stats.issuedBooks}</p>
                     </div>
                 </div>
@@ -169,7 +169,7 @@ const AdminDashboard = () => {
                                 {mostBorrowed.map((b, i) => (
                                     <div key={b._id} className="list-item-v2">
                                         <span>{i+1}. {b.bookName || b.Title}</span>
-                                        <strong>{b.BorrowCount || 0} loans</strong>
+                                        <strong>{b.BorrowCount || 0} Fines</strong>
                                     </div>
                                 ))}
                             </div>

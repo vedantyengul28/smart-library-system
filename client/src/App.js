@@ -13,6 +13,7 @@ import AdminDashboard from "./pages/Pages/Admin/Dashboard";
 import LibrarianDashboard from "./pages/Pages/Librarian/Dashboard";
 import StudentDashboard from "./pages/Pages/Student/Dashboard";
 import Chatbot from "./pages/Components/Chatbot";
+import Reports from "./pages/Pages/Reports/Reports";
 
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
@@ -81,6 +82,7 @@ function App() {
           <Route path="/signin" element={user ? <Navigate to="/home" /> : <SignIn onLogin={login} />} />
           <Route path="/cart" element={user ? <Cart user={user} /> : <Navigate to="/signin" />} />
           <Route path="/profile" element={user ? <Profile user={user} /> : <Navigate to="/signin" />} />
+          <Route path="/reports" element={user ? <Reports /> : <Navigate to="/signin" />} />
           <Route path="/borrower" element={user && (user.userType === "librarian" || user.userType === "admin") ? <Borrower user={user} /> : <Navigate to="/home" />} />
         </Routes>
         {user && (user.userType === "student" || user.userType === "user") && <Chatbot />}

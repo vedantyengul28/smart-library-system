@@ -5,7 +5,19 @@ const LandingPage = () => {
   return (
     <div className="landing-container">
       <header className="landing-header">
-        <div className="logo">ENTC <span className="highlight">Smart Library</span></div>
+        <div className="logo">
+          <img src="/assets/logo/college_logo.png" alt="Logo" className="navbar-logo-img" />
+          ENTC  <span className="highlight"> Smart Library - <span
+    style={{
+      fontSize: "1.25rem",
+      color: "black",
+      fontWeight: "700",
+      fontStyle: "italic",
+    }}
+  >
+    {" "}TSSM BSCOER
+  </span></span>
+        </div>
         <div className="nav-buttons">
           <a href="/signin" className="login-btn">Login</a>
           <a href="/signup" className="signup-btn">Get Started</a>
@@ -46,7 +58,8 @@ const LandingPage = () => {
       </section>
 
       <footer className="landing-footer">
-        <p>© 2026 ENTC Smart Library System - Department of Electronics & Telecommunication</p>
+        <p>© 2026 ENTC Smart Library System
+          Made by - Vaishnavi Yengul , Ashok Dhanesh (Batch - 2026 Department of Electronics & Telecommunication)</p>
       </footer>
     </div>
   );

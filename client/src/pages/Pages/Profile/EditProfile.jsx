@@ -19,7 +19,7 @@ const EditProfile = () => {
     const fetchData = async () => {
       try {
         const response = await axios.get(
-          `${import.meta.env.VITE_API_URL}/userDetail/${id}`
+          `https://smart-library-system-bhoy.onrender.com/userDetail/${id}`
         );
         setUser(response.data);
         setData({
@@ -43,7 +43,7 @@ const EditProfile = () => {
 
   const submitForm = async () => {
     try {
-      await axios.post(`${import.meta.env.VITE_API_URL}/updateUser`, data);
+      await axios.post(`https://smart-library-system-bhoy.onrender.com/updateUser`, data);
       toast.success("Profile updated successfully");
       setTimeout(() => {
         window.location.href = "/home";

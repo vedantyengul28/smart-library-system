@@ -6,6 +6,33 @@
     |-- package-lock.json
     |-- package.json
     |-- public
+        |-- assets
+            |-- logo
+                |-- college_logo.png
+                |-- college_logo_favicon.png
+            |-- reports
+                |-- BE project list 20-21.docx
+                |-- BE project list 24-25.docx
+                |-- BE project list-19_20 (1).docx
+                |-- BE project list-21-22.docx
+                |-- BE project list-22_23.docx
+                |-- BE project list23-24.....docx
+        |-- book-covers
+            |-- DatabaseManagementSystems.PNG
+            |-- DatabaseSystemConcepts.PNG
+            |-- DataMining.PNG
+            |-- defaultCover.png
+            |-- DigitalCommunication.PNG
+            |-- DigitalSignalProcessing.PNG
+            |-- EmbeddedSystems.PNG
+            |-- Gate2023.PNG
+            |-- IntroductionToMachineLearningWithPython.PNG
+            |-- MicrowaveEngineering.PNG
+            |-- NeuralNetworksandLearningMachines.PNG
+            |-- ProgrammingInC.PNG
+            |-- RadiationAndMicroWaveTechniques.PNG
+            |-- The8051Microcontroller and embedded system.PNG
+            |-- WirelessCommunication.PNG
         |-- favicon.ico
         |-- index.html
         |-- logo192.png
@@ -73,6 +100,9 @@
                 |-- Profile
                     |-- EditProfile.jsx
                     |-- Profile.jsx
+                |-- Reports
+                    |-- Reports.css
+                    |-- Reports.jsx
                 |-- Student
                     |-- Dashboard.css
                     |-- Dashboard.jsx

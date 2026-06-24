@@ -17,6 +17,14 @@
     align-items: center;
 }
 
+.navbar-logo-img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: contain;
+    margin-right: 10px;
+}
+
 .logo-text {
     font-size: 1.5rem;
     font-weight: 800;

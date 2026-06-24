@@ -15,7 +15,7 @@ const AllMember = ({ user }) => {
     const send = { books: books, username: username };
     console.log(send);
     await axios
-      .post(`${import.meta.env.VITE_API_URL}/addToCart`, send, {})
+      .post(`https://smart-library-system-bhoy.onrender.com/addToCart`, send, {})
       .then((response) => {
         console.log(response);
       });
@@ -27,7 +27,7 @@ const AllMember = ({ user }) => {
 
   const fetchData = async () => {
     // setInterval(async () => {
-    const response = await axios.get("${import.meta.env.VITE_API_URL}/allUser");
+    const response = await axios.get("https://smart-library-system-bhoy.onrender.com/allUser");
     setData(response.data);
     // }, 1500);
   };
